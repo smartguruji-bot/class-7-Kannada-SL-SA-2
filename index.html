@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FLN 2026-27 | Medium Wise Learning Resources | SmartGuruji</title>
+<style>
+/* SmartGuruji FLN directory — all selectors use the unique sgfln26 namespace */
+#sgfln26-root{
+  --sgfln26-ink:#172033;--sgfln26-muted:#596579;--sgfln26-paper:#f5f7fb;
+  font-family:system-ui,-apple-system,"Noto Sans Devanagari","Noto Sans Kannada",sans-serif;
+  color:var(--sgfln26-ink);font-size:1.2rem;line-height:1.6;
+  max-width:1100px;margin:18px auto;padding:clamp(12px,3vw,26px);
+  background:linear-gradient(145deg,#fff 0%,#f4f7ff 100%);
+  border-radius:24px;box-sizing:border-box;
+}
+#sgfln26-root *{box-sizing:border-box}
+#sgfln26-root .sgfln26-hero{
+  text-align:center;padding:clamp(22px,5vw,42px) 16px;border-radius:20px;
+  color:#fff;background:linear-gradient(125deg,#14213d,#284b83 55%,#6b4bb7);
+  box-shadow:0 12px 30px #1e315426;
+}
+#sgfln26-root .sgfln26-brand{font-size:1.2rem;font-weight:800;letter-spacing:.08em;color:#ffe68a}
+#sgfln26-root .sgfln26-hero h2{font-size:clamp(1.7rem,5vw,2.5rem);line-height:1.25;margin:8px 0;color:#fff}
+#sgfln26-root .sgfln26-hero p{margin:8px auto 0;max-width:760px;color:#eef3ff}
+#sgfln26-root .sgfln26-intro{margin:18px 0;padding:14px 18px;border-radius:14px;background:#fff;border:1px solid #e4e9f3;color:var(--sgfln26-muted)}
+#sgfln26-root .sgfln26-medium{margin:22px 0;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 8px 24px #17203312;border:1px solid #e5eaf2}
+#sgfln26-root .sgfln26-medium-head{padding:17px 20px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#sgfln26-root .sgfln26-medium-head h3{font-size:1.5rem;margin:0;color:#fff}
+#sgfln26-root .sgfln26-medium-head span{font-size:1.2rem;font-weight:700;opacity:.95}
+#sgfln26-root .sgfln26-marathi .sgfln26-medium-head{background:linear-gradient(110deg,#a52b55,#e45b77)}
+#sgfln26-root .sgfln26-kannada .sgfln26-medium-head{background:linear-gradient(110deg,#176b45,#269b78)}
+#sgfln26-root .sgfln26-english .sgfln26-medium-head{background:linear-gradient(110deg,#2454a6,#3988d8)}
+#sgfln26-root .sgfln26-medium-body{padding:clamp(12px,2.5vw,22px)}
+#sgfln26-root .sgfln26-subject{margin:12px 0;border:1px solid #e7ebf2;border-radius:15px;overflow:hidden;background:#fff}
+#sgfln26-root .sgfln26-subject>summary,
+#sgfln26-root .sgfln26-category>summary{
+  cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;
+  gap:12px;padding:14px 16px;font-weight:800;min-height:54px;
+}
+#sgfln26-root summary::-webkit-details-marker{display:none}
+#sgfln26-root .sgfln26-subject>summary:after,
+#sgfln26-root .sgfln26-category>summary:after{content:"＋";font-weight:900;font-size:1.3rem}
+#sgfln26-root details[open]>summary:after{content:"−"}
+#sgfln26-root .sgfln26-marathi .sgfln26-subject>summary{background:#fff0f3;color:#9f244c}
+#sgfln26-root .sgfln26-kannada .sgfln26-subject>summary{background:#eaf8f1;color:#176b45}
+#sgfln26-root .sgfln26-english .sgfln26-subject>summary{background:#edf4ff;color:#2454a6}
+#sgfln26-root .sgfln26-subject-content{padding:8px 12px 14px}
+#sgfln26-root .sgfln26-category{margin:9px 0;border:1px solid #edf0f5;border-radius:12px;overflow:hidden}
+#sgfln26-root .sgfln26-category>summary{background:#f8f9fc;color:#303c50;font-weight:750}
+#sgfln26-root .sgfln26-link-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;padding:12px}
+#sgfln26-root .sgfln26-link{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:12px 14px;border-radius:11px;text-decoration:none;font-weight:750;
+  min-height:54px;border:1px solid #dce3ee;background:#fff;color:#24344d;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+#sgfln26-root .sgfln26-link:after{content:"↗";font-size:1.2rem;flex:none}
+#sgfln26-root .sgfln26-link:hover{transform:translateY(-2px);box-shadow:0 7px 16px #17203318}
+#sgfln26-root .sgfln26-marathi .sgfln26-link{border-left:5px solid #d94c72}
+#sgfln26-root .sgfln26-kannada .sgfln26-link{border-left:5px solid #24956d}
+#sgfln26-root .sgfln26-english .sgfln26-link{border-left:5px solid #3479cb}
+#sgfln26-root .sgfln26-link small{display:block;font-size:1.05rem;font-weight:500;color:#68758a}
+#sgfln26-root .sgfln26-note{padding:13px 16px;margin-top:18px;background:#fff8e6;border:1px solid #f4dfa2;border-radius:13px;color:#654d16}
+#sgfln26-root .sgfln26-footer{text-align:center;color:#68758a;padding:18px 8px 4px;font-weight:650}
+#sgfln26-root a:focus-visible,#sgfln26-root summary:focus-visible{outline:3px solid #f3b52b;outline-offset:3px}
+@media(max-width:560px){
+ #sgfln26-root{padding:10px;margin:8px auto;border-radius:16px}
+ #sgfln26-root .sgfln26-medium-head{align-items:flex-start}
+ #sgfln26-root .sgfln26-link-list{grid-template-columns:1fr;padding:9px}
+ #sgfln26-root .sgfln26-subject>summary,#sgfln26-root .sgfln26-category>summary{padding:13px}
+}
+@media(prefers-reduced-motion:reduce){#sgfln26-root *{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="sgfln26-root">
+  <header class="sgfln26-hero">
+    <div class="sgfln26-brand">SMARTGURUJI • TEACHER RESOURCE HUB</div>
+    <h2>FLN 2026–27 Resource Centre</h2>
+    <p>इयत्ता 4 थी ते 10 वी | माध्यमनिहाय • विषयानुसार • साहित्याच्या प्रकारानुसार</p>
+  </header>
+
+  <div class="sgfln26-intro">
+    शिक्षकांसाठी FLN सरावपत्रिका, प्रश्नपत्रिका आणि कृती आराखडा जनरेटर एकाच ठिकाणी उपलब्ध.
+    आवश्यक माध्यम, विषय आणि साहित्याचा प्रकार निवडून संबंधित लिंक उघडा.
+  </div>
+
+  <!-- 1. MARATHI MEDIUM -->
+  <section class="sgfln26-medium sgfln26-marathi" aria-label="Marathi Medium resources">
+    <div class="sgfln26-medium-head"><h3>1. मराठी माध्यम</h3><span>MARATHI MEDIUM</span></div>
+    <div class="sgfln26-medium-body">
+
+      <details class="sgfln26-subject" open>
+        <summary>📘 मराठी विषय</summary>
+        <div class="sgfln26-subject-content">
+          <details class="sgfln26-category" open>
+            <summary>📝 प्रश्नपत्रिका (Question Papers)</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/09/fln-question-paper-marathi.html" target="_blank" rel="noopener">मराठी FLN LO-1 प्रश्नपत्रिका <small>इयत्ता 4 ते 10</small></a>
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/marathi-fln-lo-2-3-4-question-paper-generator.html" target="_blank" rel="noopener">मराठी FLN LO-2, LO-3, LO-4 प्रश्नपत्रिका <small>इयत्ता 4 ते 10</small></a>
+            </div>
+          </details>
+          <details class="sgfln26-category">
+            <summary>📄 सरावपत्रिका (Practice Sheets)</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/fln-marathi-practice-sheet-generator-2026-27-class-4-to-10.html" target="_blank" rel="noopener">मराठी FLN सरावपत्रिका जनरेटर <small>2026–27 • इयत्ता 4 ते 10</small></a>
+            </div>
+          </details>
+          <details class="sgfln26-category">
+            <summary>📅 कृती आराखडा (Action Plan)</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/09/fln-action-plan-generator-marathi-lo1-class-4-to-10.html" target="_blank" rel="noopener">मराठी FLN LO-1 कृती आराखडा <small>इयत्ता 4 ते 10</small></a>
+            </div>
+          </details>
+        </div>
+      </details>
+
+      <details class="sgfln26-subject">
+        <summary>📗 इंग्रजी विषय</summary>
+        <div class="sgfln26-subject-content">
+          <details class="sgfln26-category">
+            <summary>📄 सरावपत्रिका (Worksheets)</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/english-fln-worksheet-generator-classes-4-to-10-lo1-to-lo4.html" target="_blank" rel="noopener">English FLN Worksheet Generator <small>LO-1 ते LO-4 • Classes 4 to 10</small></a>
+            </div>
+          </details>
+          <details class="sgfln26-category">
+            <summary>📝 प्रश्नपत्रिका (Question Papers)</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/09/class-4-to-10-english-fln-lba-question-paper.html" target="_blank" rel="noopener">इंग्रजी FLN LBA प्रश्नपत्रिका <small>इयत्ता 4 ते 10</small></a>
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/fln-english-question-paper-generator-lo-2-lo-3-lo-4-classes-4-10.html" target="_blank" rel="noopener">इंग्रजी FLN LO-2, LO-3, LO-4 प्रश्नपत्रिका <small>इयत्ता 4 ते 10</small></a>
+            </div>
+          </details>
+          <details class="sgfln26-category">
+            <summary>📅 कृती आराखडा (Action Plan)</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/fln-english-action-plan-generator-2026-27-classes-4-to-10.html" target="_blank" rel="noopener">इंग्रजी FLN कृती आराखडा <small>2026–27 • इयत्ता 4 ते 10</small></a>
+            </div>
+          </details>
+        </div>
+      </details>
+
+      <details class="sgfln26-subject">
+        <summary>📙 गणित विषय</summary>
+        <div class="sgfln26-subject-content">
+          <details class="sgfln26-category">
+            <summary>📝 प्रश्नपत्रिका (Question Papers)</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/fln-maths-question-paper-generator-marathi.html" target="_blank" rel="noopener">गणित FLN प्रश्नपत्रिका <small>इयत्ता 4 ते 10</small></a>
+            </div>
+          </details>
+          <details class="sgfln26-category">
+            <summary>📄 सरावपत्रिका (Practice Sheets)</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/fln-maths-practice-sheet-generator-class-4-to-10-2026-27-marathi.html" target="_blank" rel="noopener">गणित FLN सरावपत्रिका जनरेटर <small>2026–27 • इयत्ता 4 ते 10</small></a>
+            </div>
+          </details>
+          <details class="sgfln26-category">
+            <summary>📅 कृती आराखडा (Action Plan)</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/fln-maths-action-plan-generator-marathi-2026-27.html" target="_blank" rel="noopener">गणित FLN कृती आराखडा <small>2026–27 • इयत्ता 4 ते 10</small></a>
+            </div>
+          </details>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 2. KANNADA MEDIUM -->
+  <section class="sgfln26-medium sgfln26-kannada" aria-label="Kannada Medium resources">
+    <div class="sgfln26-medium-head"><h3>2. ಕನ್ನಡ ಮಾಧ್ಯಮ / कन्नड माध्यम</h3><span>KANNADA MEDIUM</span></div>
+    <div class="sgfln26-medium-body">
+
+      <details class="sgfln26-subject" open>
+        <summary>📘 ಕನ್ನಡ विषय (Kannada)</summary>
+        <div class="sgfln26-subject-content">
+          <details class="sgfln26-category" open>
+            <summary>📝 ಪ್ರಶ್ನೆಪತ್ರಿಕೆ (Question Papers)</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/12/fln-kannada-question-paper-generator-class-4-to-10.html" target="_blank" rel="noopener">ಕನ್ನಡ FLN ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ಜನರೇಟರ್ <small>LO-1 ರಿಂದ LO-4 • ತರಗತಿ 4 ರಿಂದ 10</small></a>
+            </div>
+          </details>
+          <details class="sgfln26-category">
+            <summary>📅 ಕ್ರಿಯಾ ಯೋಜನೆ (Action Plan)</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/12/fln-kannada-action-plan-generator-class-4-to-10.html" target="_blank" rel="noopener">ಕನ್ನಡ FLN ಕ್ರಿಯಾ ಯೋಜನೆ <small>ತರಗತಿ 4 ರಿಂದ 10</small></a>
+            </div>
+          </details>
+        </div>
+      </details>
+
+      <details class="sgfln26-subject">
+        <summary>📗 ಇಂಗ್ಲಿಷ್ ವಿಷಯ (English)</summary>
+        <div class="sgfln26-subject-content">
+          <details class="sgfln26-category">
+            <summary>📄 सरावपत्रिका / Worksheet</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/english-fln-worksheet-generator-classes-4-to-10-lo1-to-lo4.html" target="_blank" rel="noopener">English FLN Worksheet Generator <small>LO-1 ते LO-4 • Classes 4 to 10</small></a>
+            </div>
+          </details>
+          <details class="sgfln26-category">
+            <summary>📝 ಪ್ರಶ್ನೆಪತ್ರಿಕೆ (Question Papers)</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/09/class-4-to-10-english-fln-lba-question-paper.html" target="_blank" rel="noopener">English FLN LBA Question Paper <small>Classes 4 to 10</small></a>
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/fln-english-question-paper-generator-lo-2-lo-3-lo-4-classes-4-10.html" target="_blank" rel="noopener">English FLN LO-2, LO-3, LO-4 Question Paper <small>Classes 4 to 10</small></a>
+            </div>
+          </details>
+          <details class="sgfln26-category">
+            <summary>📅 ಕ್ರಿಯಾ ಯೋಜನೆ (Action Plan)</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/12/fln-english-maths-action-plan-generator-class-4-to-10.html" target="_blank" rel="noopener">English &amp; Maths Action Plan <small>Classes 4 to 10</small></a>
+            </div>
+          </details>
+        </div>
+      </details>
+
+      <details class="sgfln26-subject">
+        <summary>📙 ಗಣಿತ ವಿಷಯ (Mathematics)</summary>
+        <div class="sgfln26-subject-content">
+          <details class="sgfln26-category">
+            <summary>📝 ಪ್ರಶ್ನೆಪತ್ರಿಕೆ (Question Papers)</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/12/fln-maths-question-paper-generator-class-4-to-10-kannada.html" target="_blank" rel="noopener">ಗಣಿತ FLN ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ಜನರೇಟರ್ <small>LO-1 ರಿಂದ LO-4 • ತರಗತಿ 4 ರಿಂದ 10</small></a>
+            </div>
+          </details>
+          <details class="sgfln26-category">
+            <summary>📅 ಕ್ರಿಯಾ ಯೋಜನೆ (Action Plan)</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/12/fln-kannada-maths-action-plan-generator-class-4-to-10.html" target="_blank" rel="noopener">ಗಣಿತ FLN ಕ್ರಿಯಾ ಯೋಜನೆ <small>ತರಗತಿ 4 ರಿಂದ 10</small></a>
+            </div>
+          </details>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 3. ENGLISH MEDIUM -->
+  <section class="sgfln26-medium sgfln26-english" aria-label="English Medium resources">
+    <div class="sgfln26-medium-head"><h3>3. English Medium</h3><span>ENGLISH MEDIUM</span></div>
+    <div class="sgfln26-medium-body">
+
+      <details class="sgfln26-subject" open>
+        <summary>📘 English Subject</summary>
+        <div class="sgfln26-subject-content">
+          <details class="sgfln26-category" open>
+            <summary>📄 Worksheets / Practice Sheets</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/english-fln-worksheet-generator-classes-4-to-10-lo1-to-lo4.html" target="_blank" rel="noopener">English FLN Worksheet Generator <small>LO-1 to LO-4 • Classes 4 to 10</small></a>
+            </div>
+          </details>
+          <details class="sgfln26-category">
+            <summary>📝 Question Papers</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/09/class-4-to-10-english-fln-lba-question-paper.html" target="_blank" rel="noopener">English FLN LBA Question Paper <small>Classes 4 to 10</small></a>
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/fln-english-question-paper-generator-lo-2-lo-3-lo-4-classes-4-10.html" target="_blank" rel="noopener">English FLN LO-2, LO-3, LO-4 Question Paper <small>Classes 4 to 10</small></a>
+            </div>
+          </details>
+          <details class="sgfln26-category">
+            <summary>📅 Action Plan</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/12/fln-english-maths-action-plan-generator-class-4-to-10.html" target="_blank" rel="noopener">English &amp; Maths FLN Action Plan <small>Classes 4 to 10</small></a>
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/fln-english-action-plan-generator-2026-27-classes-4-to-10.html" target="_blank" rel="noopener">English FLN Action Plan <small>2026–27 • Classes 4 to 10</small></a>
+            </div>
+          </details>
+        </div>
+      </details>
+
+      <details class="sgfln26-subject">
+        <summary>📙 Mathematics Subject</summary>
+        <div class="sgfln26-subject-content">
+          <details class="sgfln26-category">
+            <summary>📄 Practice Sheets</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/12/fln-mathematics-practice-sheet-generator-classes-4-to-10.html" target="_blank" rel="noopener">FLN Mathematics Practice Sheet Generator <small>Classes 4 to 10</small></a>
+            </div>
+          </details>
+          <details class="sgfln26-category">
+            <summary>📝 Question Papers</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/12/fln-maths-question-paper-generator-lo1-to-lo4-classes-4-to-10.html" target="_blank" rel="noopener">FLN Mathematics Question Paper Generator <small>LO-1 to LO-4 • Classes 4 to 10</small></a>
+            </div>
+          </details>
+          <details class="sgfln26-category">
+            <summary>📅 Action Plan</summary>
+            <div class="sgfln26-link-list">
+              <a class="sgfln26-link" href="https://smartguruji.in/2026/12/fln-english-maths-action-plan-generator-class-4-to-10.html" target="_blank" rel="noopener">English &amp; Maths FLN Action Plan <small>Classes 4 to 10</small></a>
+            </div>
+          </details>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <div class="sgfln26-note">
+    <strong>टीप:</strong> काही जनरेटर एकापेक्षा अधिक विषयांसाठी संयुक्त आहेत. त्यामुळे English &amp; Maths Action Plan संबंधित दोन्ही विषयांखाली दाखवला आहे. वापरकर्त्याने दिलेल्या यादीतील एकसारख्या URL ची पुनरावृत्ती टाळली आहे.
+  </div>
+  <footer class="sgfln26-footer">© SmartGuruji | FLN Resources 2026–27</footer>
+</div>
+</body>
+</html>
