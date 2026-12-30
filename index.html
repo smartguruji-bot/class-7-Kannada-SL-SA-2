@@ -1,301 +1,1942 @@
 <!DOCTYPE html>
-<html lang="mr">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FLN 2026-27 | Medium Wise Learning Resources | SmartGuruji</title>
-<style>
-/* SmartGuruji FLN directory — all selectors use the unique sgfln26 namespace */
-#sgfln26-root{
-  --sgfln26-ink:#172033;--sgfln26-muted:#596579;--sgfln26-paper:#f5f7fb;
-  font-family:system-ui,-apple-system,"Noto Sans Devanagari","Noto Sans Kannada",sans-serif;
-  color:var(--sgfln26-ink);font-size:1.2rem;line-height:1.6;
-  max-width:1100px;margin:18px auto;padding:clamp(12px,3vw,26px);
-  background:linear-gradient(145deg,#fff 0%,#f4f7ff 100%);
-  border-radius:24px;box-sizing:border-box;
-}
-#sgfln26-root *{box-sizing:border-box}
-#sgfln26-root .sgfln26-hero{
-  text-align:center;padding:clamp(22px,5vw,42px) 16px;border-radius:20px;
-  color:#fff;background:linear-gradient(125deg,#14213d,#284b83 55%,#6b4bb7);
-  box-shadow:0 12px 30px #1e315426;
-}
-#sgfln26-root .sgfln26-brand{font-size:1.2rem;font-weight:800;letter-spacing:.08em;color:#ffe68a}
-#sgfln26-root .sgfln26-hero h2{font-size:clamp(1.7rem,5vw,2.5rem);line-height:1.25;margin:8px 0;color:#fff}
-#sgfln26-root .sgfln26-hero p{margin:8px auto 0;max-width:760px;color:#eef3ff}
-#sgfln26-root .sgfln26-intro{margin:18px 0;padding:14px 18px;border-radius:14px;background:#fff;border:1px solid #e4e9f3;color:var(--sgfln26-muted)}
-#sgfln26-root .sgfln26-medium{margin:22px 0;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 8px 24px #17203312;border:1px solid #e5eaf2}
-#sgfln26-root .sgfln26-medium-head{padding:17px 20px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-#sgfln26-root .sgfln26-medium-head h3{font-size:1.5rem;margin:0;color:#fff}
-#sgfln26-root .sgfln26-medium-head span{font-size:1.2rem;font-weight:700;opacity:.95}
-#sgfln26-root .sgfln26-marathi .sgfln26-medium-head{background:linear-gradient(110deg,#a52b55,#e45b77)}
-#sgfln26-root .sgfln26-kannada .sgfln26-medium-head{background:linear-gradient(110deg,#176b45,#269b78)}
-#sgfln26-root .sgfln26-english .sgfln26-medium-head{background:linear-gradient(110deg,#2454a6,#3988d8)}
-#sgfln26-root .sgfln26-medium-body{padding:clamp(12px,2.5vw,22px)}
-#sgfln26-root .sgfln26-subject{margin:12px 0;border:1px solid #e7ebf2;border-radius:15px;overflow:hidden;background:#fff}
-#sgfln26-root .sgfln26-subject>summary,
-#sgfln26-root .sgfln26-category>summary{
-  cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;
-  gap:12px;padding:14px 16px;font-weight:800;min-height:54px;
-}
-#sgfln26-root summary::-webkit-details-marker{display:none}
-#sgfln26-root .sgfln26-subject>summary:after,
-#sgfln26-root .sgfln26-category>summary:after{content:"＋";font-weight:900;font-size:1.3rem}
-#sgfln26-root details[open]>summary:after{content:"−"}
-#sgfln26-root .sgfln26-marathi .sgfln26-subject>summary{background:#fff0f3;color:#9f244c}
-#sgfln26-root .sgfln26-kannada .sgfln26-subject>summary{background:#eaf8f1;color:#176b45}
-#sgfln26-root .sgfln26-english .sgfln26-subject>summary{background:#edf4ff;color:#2454a6}
-#sgfln26-root .sgfln26-subject-content{padding:8px 12px 14px}
-#sgfln26-root .sgfln26-category{margin:9px 0;border:1px solid #edf0f5;border-radius:12px;overflow:hidden}
-#sgfln26-root .sgfln26-category>summary{background:#f8f9fc;color:#303c50;font-weight:750}
-#sgfln26-root .sgfln26-link-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;padding:12px}
-#sgfln26-root .sgfln26-link{
-  display:flex;align-items:center;justify-content:space-between;gap:10px;
-  padding:12px 14px;border-radius:11px;text-decoration:none;font-weight:750;
-  min-height:54px;border:1px solid #dce3ee;background:#fff;color:#24344d;
-  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
-}
-#sgfln26-root .sgfln26-link:after{content:"↗";font-size:1.2rem;flex:none}
-#sgfln26-root .sgfln26-link:hover{transform:translateY(-2px);box-shadow:0 7px 16px #17203318}
-#sgfln26-root .sgfln26-marathi .sgfln26-link{border-left:5px solid #d94c72}
-#sgfln26-root .sgfln26-kannada .sgfln26-link{border-left:5px solid #24956d}
-#sgfln26-root .sgfln26-english .sgfln26-link{border-left:5px solid #3479cb}
-#sgfln26-root .sgfln26-link small{display:block;font-size:1.05rem;font-weight:500;color:#68758a}
-#sgfln26-root .sgfln26-note{padding:13px 16px;margin-top:18px;background:#fff8e6;border:1px solid #f4dfa2;border-radius:13px;color:#654d16}
-#sgfln26-root .sgfln26-footer{text-align:center;color:#68758a;padding:18px 8px 4px;font-weight:650}
-#sgfln26-root a:focus-visible,#sgfln26-root summary:focus-visible{outline:3px solid #f3b52b;outline-offset:3px}
-@media(max-width:560px){
- #sgfln26-root{padding:10px;margin:8px auto;border-radius:16px}
- #sgfln26-root .sgfln26-medium-head{align-items:flex-start}
- #sgfln26-root .sgfln26-link-list{grid-template-columns:1fr;padding:9px}
- #sgfln26-root .sgfln26-subject>summary,#sgfln26-root .sgfln26-category>summary{padding:13px}
-}
-@media(prefers-reduced-motion:reduce){#sgfln26-root *{transition:none!important}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Class 7 Second Language English SA-2 Question Paper Generator (2026-27) - SmartGuruji</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* =====================================================================
+       SCOPED STYLES FOR #sg7engsa2-root (SMARTGURUJI Class 7 English SL SA-2)
+       ===================================================================== */
+    #sg7engsa2-root {
+      font-family: 'Noto Sans', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+      font-size: 1.2rem;
+      line-height: 1.55;
+      color: #1e293b;
+      background: #f1f5f9;
+      margin: 0;
+      padding: 16px 12px 36px;
+      box-sizing: border-box;
+    }
+
+    #sg7engsa2-root *,
+    #sg7engsa2-root *::before,
+    #sg7engsa2-root *::after {
+      box-sizing: border-box;
+    }
+
+    .sg7engsa2-container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    /* Hero Intro Card */
+    .sg7engsa2-hero {
+      background: linear-gradient(135deg, #1d4ed8 0%, #6d28d9 58%, #ea580c 100%);
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 26px rgba(37, 99, 235, 0.22);
+    }
+
+    .sg7engsa2-brand-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      margin-bottom: 10px;
+    }
+
+    .sg7engsa2-hero-title {
+      margin: 0 0 10px 0;
+      font-size: 1.55rem;
+      font-weight: 800;
+      line-height: 1.35;
+      color: #ffffff;
+    }
+
+    .sg7engsa2-hero-desc {
+      margin: 0 0 12px 0;
+      font-size: 1.18rem;
+      color: #f8fafc;
+    }
+
+    .sg7engsa2-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .sg7engsa2-badge {
+      background: rgba(15, 23, 42, 0.26);
+      color: #ffffff;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    /* Control Panel */
+    .sg7engsa2-panel {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+    }
+
+    .sg7engsa2-panel-title {
+      font-size: 1.22rem;
+      font-weight: 800;
+      color: #1e3a8a;
+      margin: 0 0 10px 0;
+    }
+
+    /* Marks Selection Tabs */
+    .sg7engsa2-marks-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .sg7engsa2-mark-btn {
+      font-family: inherit;
+      font-size: 1.15rem;
+      font-weight: 700;
+      padding: 12px 10px;
+      border: none;
+      border-radius: 12px;
+      background: #e2e8f0;
+      color: #334155;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-align: center;
+    }
+
+    .sg7engsa2-mark-btn small {
+      display: block;
+      font-size: 0.96rem;
+      font-weight: 600;
+      opacity: 0.9;
+      margin-top: 2px;
+    }
+
+    .sg7engsa2-mark-btn.sg7engsa2-active {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #ffffff;
+      box-shadow: 0 6px 14px rgba(37, 99, 235, 0.28);
+    }
+
+    /* Form Grid */
+    .sg7engsa2-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .sg7engsa2-field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .sg7engsa2-field label {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #334155;
+    }
+
+    .sg7engsa2-field input,
+    .sg7engsa2-field select {
+      font-family: inherit;
+      font-size: 1.12rem;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1.5px solid #cbd5e1;
+      background: #f8fafc;
+      color: #0f172a;
+      outline: none;
+    }
+
+    .sg7engsa2-field input:focus,
+    .sg7engsa2-field select:focus {
+      border-color: #2563eb;
+      background: #ffffff;
+    }
+
+    .sg7engsa2-toggles {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-bottom: 16px;
+      padding: 10px 14px;
+      background: #f8fafc;
+      border-radius: 10px;
+    }
+
+    .sg7engsa2-toggle-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #1e293b;
+      cursor: pointer;
+    }
+
+    .sg7engsa2-toggle-item input {
+      width: 18px;
+      height: 18px;
+      accent-color: #6d28d9;
+      cursor: pointer;
+    }
+
+    /* Action Buttons */
+    .sg7engsa2-btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .sg7engsa2-btn {
+      font-family: inherit;
+      font-size: 1.1rem;
+      font-weight: 700;
+      padding: 11px 16px;
+      border: none;
+      border-radius: 11px;
+      cursor: pointer;
+      color: #ffffff;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+      flex: 1 1 175px;
+    }
+
+    .sg7engsa2-btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.95;
+    }
+
+    .sg7engsa2-btn-blue { background: linear-gradient(135deg, #2563eb, #1d4ed8); }
+    .sg7engsa2-btn-purple { background: linear-gradient(135deg, #7c3aed, #6d28d9); }
+    .sg7engsa2-btn-orange { background: linear-gradient(135deg, #ea580c, #c2410c); }
+    .sg7engsa2-btn-green { background: linear-gradient(135deg, #059669, #047857); }
+    .sg7engsa2-btn-red { background: linear-gradient(135deg, #dc2626, #b91c1c); }
+    .sg7engsa2-btn-slate { background: linear-gradient(135deg, #475569, #334155); }
+
+    /* Validation Status Bar */
+    .sg7engsa2-status {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      background: #ecfdf5;
+      color: #065f46;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      border-left: 4px solid #059669;
+    }
+
+    /* Set Switcher */
+    .sg7engsa2-set-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .sg7engsa2-set-pill {
+      font-family: inherit;
+      font-size: 1.05rem;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1.5px solid #cbd5e1;
+      background: #ffffff;
+      color: #334155;
+      cursor: pointer;
+    }
+
+    .sg7engsa2-set-pill.sg7engsa2-active {
+      background: #ea580c;
+      color: #ffffff;
+      border-color: #ea580c;
+    }
+
+    /* View Tabs */
+    .sg7engsa2-tabs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px;
+    }
+
+    .sg7engsa2-tab {
+      font-family: inherit;
+      font-size: 1.12rem;
+      font-weight: 700;
+      padding: 11px 12px;
+      border: none;
+      border-radius: 10px;
+      background: #e2e8f0;
+      color: #334155;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .sg7engsa2-tab.sg7engsa2-active {
+      background: #6d28d9;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(109, 40, 217, 0.28);
+    }
+
+    /* Teacher Question Editor Drawer */
+    .sg7engsa2-editor {
+      display: none;
+      background: #fff7ed;
+      border: 1.5px solid #fdba74;
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+
+    .sg7engsa2-editor.sg7engsa2-open {
+      display: block;
+    }
+
+    .sg7engsa2-editor-row {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 10px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .sg7engsa2-editor-row label {
+      display: block;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: #9a3412;
+      margin-bottom: 4px;
+    }
+
+    .sg7engsa2-editor-row textarea {
+      width: 100%;
+      font-family: inherit;
+      font-size: 1.08rem;
+      padding: 8px 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      resize: vertical;
+      min-height: 50px;
+    }
+
+    /* Printable Paper Preview Surface */
+    .sg7engsa2-paper {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 24px 26px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);
+      color: #000000;
+      position: relative;
+    }
+
+    .sg7engsa2-paper-top {
+      text-align: center;
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+
+    .sg7engsa2-logo-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 4px;
+    }
+
+    .sg7engsa2-logo-svg {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+
+    .sg7engsa2-board-title {
+      font-size: 1.3rem;
+      font-weight: 800;
+      margin: 0;
+      color: #000000;
+    }
+
+    .sg7engsa2-school-name {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin: 3px 0 6px 0;
+      color: #111827;
+    }
+
+    .sg7engsa2-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px 12px;
+      text-align: left;
+      font-size: 1.1rem;
+      font-weight: 600;
+      padding-top: 6px;
+      border-top: 1px dashed #64748b;
+    }
+
+    .sg7engsa2-student-strip {
+      display: grid;
+      grid-template-columns: 2fr 1.2fr 1fr;
+      gap: 8px 12px;
+      margin-top: 8px;
+      padding: 8px 10px;
+      background: #f8fafc;
+      border: 1px solid #94a3b8;
+      border-radius: 6px;
+      font-size: 1.08rem;
+      font-weight: 600;
+      text-align: left;
+    }
+
+    .sg7engsa2-instructions {
+      background: #f8fafc;
+      padding: 8px 12px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      font-size: 1.06rem;
+    }
+
+    .sg7engsa2-sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      background: #f1f5f9;
+      padding: 7px 12px;
+      border-left: 4px solid #1e293b;
+      margin: 15px 0 9px 0;
+      font-size: 1.16rem;
+      font-weight: 800;
+      color: #000000;
+    }
+
+    .sg7engsa2-sec-marks {
+      white-space: nowrap;
+      font-size: 1.1rem;
+    }
+
+    .sg7engsa2-q-item {
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .sg7engsa2-q-text {
+      font-size: 1.16rem;
+      font-weight: 600;
+      margin: 0 0 4px 0;
+      white-space: pre-line;
+    }
+
+    .sg7engsa2-opts {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 4px 16px;
+      padding-left: 22px;
+      font-size: 1.12rem;
+      margin-top: 3px;
+    }
+
+    .sg7engsa2-subq {
+      padding-left: 20px;
+      margin-top: 4px;
+      font-size: 1.12rem;
+      font-weight: 600;
+    }
+
+    .sg7engsa2-svg-box {
+      margin: 8px 0 8px 18px;
+      max-width: 470px;
+      border: 1.2px solid #1e293b;
+      border-radius: 6px;
+      padding: 6px;
+      background: #ffffff;
+    }
+
+    .sg7engsa2-svg-box svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .sg7engsa2-poster-card {
+      margin: 8px 0 10px 18px;
+      border: 1.5px solid #1e293b;
+      border-radius: 8px;
+      padding: 12px 16px;
+      background: #f8fafc;
+      font-size: 1.1rem;
+    }
+
+    .sg7engsa2-poster-title {
+      text-align: center;
+      font-size: 1.2rem;
+      font-weight: 800;
+      border-bottom: 1px dashed #475569;
+      padding-bottom: 5px;
+      margin-bottom: 8px;
+    }
+
+    .sg7engsa2-poster-body {
+      white-space: pre-line;
+      line-height: 1.5;
+    }
+
+    .sg7engsa2-or-tag {
+      font-weight: 800;
+      text-align: center;
+      margin: 6px 0;
+      max-width: 220px;
+    }
+
+    /* Writing Lines for Answer Sheet Mode */
+    .sg7engsa2-lines {
+      margin: 3px 0 5px 18px;
+    }
+
+    .sg7engsa2-line {
+      height: 29px;
+      border-bottom: 1px dotted #334155;
+      width: 100%;
+    }
+
+    .sg7engsa2-inline-ans {
+      display: flex;
+      align-items: flex-end;
+      gap: 8px;
+      margin: 3px 0 4px 18px;
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+
+    .sg7engsa2-inline-rule {
+      flex: 1;
+      border-bottom: 1px dotted #334155;
+      height: 22px;
+    }
+
+    /* Answer Key Styling */
+    .sg7engsa2-ak-card {
+      padding: 8px 12px;
+      margin-bottom: 8px;
+      background: #f8fafc;
+      border-left: 4px solid #059669;
+      border-radius: 6px;
+      font-size: 1.12rem;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .sg7engsa2-ak-q {
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 3px;
+    }
+
+    .sg7engsa2-ak-a {
+      color: #065f46;
+      font-weight: 600;
+      white-space: pre-line;
+    }
+
+    /* Blueprint Tables */
+    .sg7engsa2-bp-heading {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 14px 0 8px 0;
+    }
+
+    .sg7engsa2-table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin-bottom: 18px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    }
+
+    .sg7engsa2-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 540px;
+      font-size: 1.08rem;
+      background: #ffffff;
+    }
+
+    .sg7engsa2-table th,
+    .sg7engsa2-table td {
+      border: 1px solid #cbd5e1;
+      padding: 7px 10px;
+      text-align: left;
+    }
+
+    .sg7engsa2-table th {
+      background: #1e293b;
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .sg7engsa2-table tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    .sg7engsa2-table tr.sg7engsa2-total td {
+      background: #e2e8f0;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .sg7engsa2-watermark-preview {
+      text-align: right;
+      font-size: 0.95rem;
+      color: #94a3b8;
+      margin-top: 14px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    /* Interlinks Card */
+    .sg7engsa2-links-card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-top: 22px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+    }
+
+    .sg7engsa2-links-title {
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: #1d4ed8;
+      margin: 0 0 14px 0;
+    }
+
+    .sg7engsa2-links-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 10px;
+    }
+
+    .sg7engsa2-link-item {
+      display: block;
+      text-decoration: none;
+      background: #f0f9ff;
+      color: #0369a1;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 1.12rem;
+      font-weight: 700;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .sg7engsa2-link-item:hover {
+      background: #e0f2fe;
+      transform: translateY(-1px);
+    }
+
+    .sg7engsa2-link-sub {
+      display: block;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: #475569;
+      margin-top: 2px;
+    }
+
+    @media (max-width: 680px) {
+      #sg7engsa2-root {
+        padding: 10px 8px 28px;
+      }
+      .sg7engsa2-marks-tabs,
+      .sg7engsa2-meta-grid,
+      .sg7engsa2-student-strip,
+      .sg7engsa2-opts {
+        grid-template-columns: 1fr;
+      }
+      .sg7engsa2-paper {
+        padding: 16px 14px;
+      }
+    }
+
+    /* Direct Print Fallback CSS (No border, 5mm margin, clean A4) */
+    @page {
+      size: A4 portrait;
+      margin: 5mm;
+    }
+
+    @media print {
+      html, body {
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+      }
+      #sg7engsa2-root {
+        background: #ffffff !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        font-size: 10pt !important;
+        line-height: 1.32 !important;
+      }
+      .sg7engsa2-no-print {
+        display: none !important;
+        visibility: hidden !important;
+        height: 0 !important;
+        overflow: hidden !important;
+      }
+      .sg7engsa2-container {
+        max-width: 100% !important;
+        margin: 0 !important;
+      }
+      .sg7engsa2-paper {
+        box-shadow: none !important;
+        border: none !important;
+        border-radius: 0 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .sg7engsa2-sec-head {
+        background: #f3f4f6 !important;
+        border-left: 2.8pt solid #000000 !important;
+        padding: 3px 7px !important;
+        margin: 7px 0 5px 0 !important;
+        font-size: 10pt !important;
+        break-after: avoid !important;
+      }
+      .sg7engsa2-q-item {
+        margin-bottom: 5px !important;
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+      .sg7engsa2-line {
+        height: 8.5mm !important;
+        border-bottom: 0.6pt dotted #000000 !important;
+      }
+      .sg7engsa2-watermark-preview {
+        position: fixed !important;
+        bottom: 1.5mm !important;
+        right: 3mm !important;
+        font-size: 8.5pt !important;
+        color: #666666 !important;
+        margin: 0 !important;
+      }
+    }
+  </style>
 </head>
 <body>
-<div id="sgfln26-root">
-  <header class="sgfln26-hero">
-    <div class="sgfln26-brand">SMARTGURUJI • TEACHER RESOURCE HUB</div>
-    <h2>FLN 2026–27 Resource Centre</h2>
-    <p>इयत्ता 4 थी ते 10 वी | माध्यमनिहाय • विषयानुसार • साहित्याच्या प्रकारानुसार</p>
-  </header>
+  <div id="sg7engsa2-root">
+    <div class="sg7engsa2-container">
 
-  <div class="sgfln26-intro">
-    शिक्षकांसाठी FLN सरावपत्रिका, प्रश्नपत्रिका आणि कृती आराखडा जनरेटर एकाच ठिकाणी उपलब्ध.
-    आवश्यक माध्यम, विषय आणि साहित्याचा प्रकार निवडून संबंधित लिंक उघडा.
+      <!-- Tool Description Card (Hidden in Print) -->
+      <header class="sg7engsa2-hero sg7engsa2-no-print">
+        <div class="sg7engsa2-brand-tag">SMARTGURUJI • KARNATAKA STATE SYLLABUS</div>
+        <h1 class="sg7engsa2-hero-title">Class 7 Second Language English — SA-2 Question Paper Generator (2026-27)</h1>
+        <p class="sg7engsa2-hero-desc">
+          कर्नाटक राज्य अभ्यासक्रम (DSERT / KTBS) इयत्ता 7वी <strong>द्वितीय भाषा इंग्रजी (Second Language English)</strong> च्या अधिकृत SA-2 नमुना प्रश्नपत्रिका आणि घटकनिहाय गुणविभागणी (Chapterwise Weightage) वर आधारित हे ऑनलाइन <strong>SA-2 प्रश्नपत्रिका जनरेटर टूल</strong> शिक्षक व विद्यार्थ्यांसाठी तयार केले आहे. एका क्लिकमध्ये <strong>30, 40 किंवा 50 गुणांची</strong> प्रश्नपत्रिका, प्रश्न व उत्तरपत्रिका, अचूक उत्तरसूची (Answer Key) आणि संपूर्ण ब्लूप्रिंट तयार करून Samsung सह सर्व ब्राउझरमध्ये स्वच्छ A4 PDF डाउनलोड करा.
+        </p>
+        <div class="sg7engsa2-badges">
+          <span class="sg7engsa2-badge">Official SA-2 Pattern: 24 Qs / 40 Marks</span>
+          <span class="sg7engsa2-badge">30 / 40 / 50 Marks Tabs</span>
+          <span class="sg7engsa2-badge">Prose 23M • Poetry 15M • Supplementary 2M</span>
+          <span class="sg7engsa2-badge">Samsung &amp; All-Browser PDF Ready</span>
+        </div>
+      </header>
+
+      <!-- Interactive Controls Panel (Hidden in Print) -->
+      <section class="sg7engsa2-panel sg7engsa2-no-print" aria-label="Question Paper Controls">
+        <h2 class="sg7engsa2-panel-title">1. Select Marks &amp; Blueprint Pattern</h2>
+        <div class="sg7engsa2-marks-tabs" role="tablist">
+          <button type="button" class="sg7engsa2-mark-btn" data-marks="30">
+            30 Marks (19 Questions)
+            <small>Time: 60 Minutes</small>
+          </button>
+          <button type="button" class="sg7engsa2-mark-btn sg7engsa2-active" data-marks="40">
+            40 Marks (24 Questions)
+            <small>Time: 90 Minutes (Official SA-2)</small>
+          </button>
+          <button type="button" class="sg7engsa2-mark-btn" data-marks="50">
+            50 Marks (29 Questions)
+            <small>Time: 120 Minutes (2 Hours)</small>
+          </button>
+        </div>
+
+        <h2 class="sg7engsa2-panel-title">2. Paper Header &amp; Generation Settings</h2>
+        <div class="sg7engsa2-grid">
+          <div class="sg7engsa2-field">
+            <label for="sg7engsa2-school">School Name</label>
+            <input type="text" id="sg7engsa2-school" value="Government Higher Primary School" />
+          </div>
+          <div class="sg7engsa2-field">
+            <label for="sg7engsa2-exam">Examination Name</label>
+            <input type="text" id="sg7engsa2-exam" value="SUMMATIVE ASSESSMENT - 2 (SA-2)" />
+          </div>
+          <div class="sg7engsa2-field">
+            <label for="sg7engsa2-year">Academic Year</label>
+            <input type="text" id="sg7engsa2-year" value="2026-27" />
+          </div>
+          <div class="sg7engsa2-field">
+            <label for="sg7engsa2-date">Date</label>
+            <input type="text" id="sg7engsa2-date" value="___ / ___ / 2027" />
+          </div>
+          <div class="sg7engsa2-field">
+            <label for="sg7engsa2-time">Duration</label>
+            <input type="text" id="sg7engsa2-time" value="90 Minutes" />
+          </div>
+          <div class="sg7engsa2-field">
+            <label for="sg7engsa2-student">Student Name (Optional)</label>
+            <input type="text" id="sg7engsa2-student" placeholder="Leave blank for writing line" />
+          </div>
+          <div class="sg7engsa2-field">
+            <label for="sg7engsa2-regno">Register No. (Optional)</label>
+            <input type="text" id="sg7engsa2-regno" placeholder="e.g., 701" />
+          </div>
+          <div class="sg7engsa2-field">
+            <label for="sg7engsa2-sets">Number of Sets</label>
+            <select id="sg7engsa2-sets">
+              <option value="1" selected>1 Set</option>
+              <option value="2">2 Sets</option>
+              <option value="3">3 Sets</option>
+              <option value="5">5 Sets</option>
+            </select>
+          </div>
+          <div class="sg7engsa2-field">
+            <label for="sg7engsa2-diff">Difficulty Level</label>
+            <select id="sg7engsa2-diff">
+              <option value="mixed" selected>Mixed</option>
+              <option value="easy">Easy</option>
+              <option value="medium">Medium</option>
+              <option value="hard">Hard</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="sg7engsa2-toggles">
+          <label class="sg7engsa2-toggle-item">
+            <input type="checkbox" id="sg7engsa2-toggle-ak" checked />
+            Enable Answer Key
+          </label>
+          <label class="sg7engsa2-toggle-item">
+            <input type="checkbox" id="sg7engsa2-toggle-logo" checked />
+            Show School Emblem
+          </label>
+        </div>
+
+        <div class="sg7engsa2-btn-row">
+          <button type="button" id="sg7engsa2-btn-new" class="sg7engsa2-btn sg7engsa2-btn-blue">Generate New Paper</button>
+          <button type="button" id="sg7engsa2-btn-set" class="sg7engsa2-btn sg7engsa2-btn-purple">Generate Another Set</button>
+          <button type="button" id="sg7engsa2-btn-edit" class="sg7engsa2-btn sg7engsa2-btn-orange">Edit Questions</button>
+          <button type="button" id="sg7engsa2-btn-ak" class="sg7engsa2-btn sg7engsa2-btn-green">View Answer Key</button>
+          <button type="button" id="sg7engsa2-btn-print" class="sg7engsa2-btn sg7engsa2-btn-red">Print / Save PDF</button>
+          <button type="button" id="sg7engsa2-btn-reset" class="sg7engsa2-btn sg7engsa2-btn-slate">Reset All</button>
+        </div>
+
+        <div id="sg7engsa2-status" class="sg7engsa2-status"></div>
+        <div id="sg7engsa2-set-switcher" class="sg7engsa2-set-bar" style="display:none;"></div>
+
+        <div class="sg7engsa2-tabs" role="tablist">
+          <button type="button" class="sg7engsa2-tab sg7engsa2-active" data-view="qp">Question Paper Only</button>
+          <button type="button" class="sg7engsa2-tab" data-view="qca">Question-Cum-Answer Sheet</button>
+          <button type="button" class="sg7engsa2-tab" data-view="ak" id="sg7engsa2-tab-ak">Answer Key</button>
+          <button type="button" class="sg7engsa2-tab" data-view="bp">Blueprint</button>
+        </div>
+      </section>
+
+      <!-- Teacher Question Editor Drawer (Hidden in Print) -->
+      <section id="sg7engsa2-editor" class="sg7engsa2-editor sg7engsa2-no-print" aria-label="Edit Questions">
+        <h2 class="sg7engsa2-panel-title" style="color:#9a3412;">Edit Questions in Current Paper</h2>
+        <div id="sg7engsa2-editor-list"></div>
+        <div class="sg7engsa2-btn-row" style="margin-top:12px; margin-bottom:0;">
+          <button type="button" id="sg7engsa2-btn-save-edit" class="sg7engsa2-btn sg7engsa2-btn-green">Save Changes</button>
+          <button type="button" id="sg7engsa2-btn-close-edit" class="sg7engsa2-btn sg7engsa2-btn-slate">Close</button>
+        </div>
+      </section>
+
+      <!-- Main Printable Area -->
+      <main id="sg7engsa2-output" class="sg7engsa2-paper" aria-live="polite"></main>
+
+      <!-- Interlinks Card (Hidden in Print) -->
+      <aside class="sg7engsa2-links-card sg7engsa2-no-print" aria-label="Useful Class 7 Study Links">
+        <h2 class="sg7engsa2-links-title">इयत्ता 7वी सर्व विषयांची प्रश्नोत्तरे व उपयुक्त लिंक्स (SmartGuruji)</h2>
+        <div class="sg7engsa2-links-grid">
+          <a class="sg7engsa2-link-item" href="https://smartguruji.in/2024/10/ktbs-class-7-marathi-textbook-solution-model-answers-part-2.html" target="_blank" rel="noopener">
+            इयत्ता 7वी मराठी भाग-2 प्रश्नोत्तरे
+            <span class="sg7engsa2-link-sub">KTBS Class 7 Marathi Solutions Part-2</span>
+          </a>
+          <a class="sg7engsa2-link-item" href="https://smartguruji.in/2024/10/karnataka-state-syllabus-7th-class-third-language-english-textbook-solutionspart-2.html" target="_blank" rel="noopener">
+            इयत्ता 7वी इंग्रजी (TL) भाग-2 प्रश्नोत्तरे
+            <span class="sg7engsa2-link-sub">Class 7 Third Language English Part-2</span>
+          </a>
+          <a class="sg7engsa2-link-item" href="https://smartguruji.in/2024/11/karnataka-state-syllabus-7th-social-science-textbook-solutions-part-2.html" target="_blank" rel="noopener">
+            इयत्ता 7वी समाज विज्ञान भाग-2 प्रश्नोत्तरे
+            <span class="sg7engsa2-link-sub">Class 7 Social Science Solutions Part-2</span>
+          </a>
+          <a class="sg7engsa2-link-item" href="https://www.smartguruji.net/2025/12/lba-model-question-bank-7th-kannada-sl-tili-kannada.html" target="_blank" rel="noopener">
+            7वी LBA मॉडेल प्रश्नकोठी — द्वितीय भाषा कन्नड (तिळी कन्नड)
+            <span class="sg7engsa2-link-sub">7th Kannada SL Tili Kannada LBA</span>
+          </a>
+          <a class="sg7engsa2-link-item" href="https://smartguruji.net/2026/10/class-7-kutuhal-science-part-2-lba-questions-answers-marathi.html" target="_blank" rel="noopener">
+            इयत्ता 7वी विज्ञान भाग-2 (कुतूहल) LBA प्रश्नोत्तरे
+            <span class="sg7engsa2-link-sub">Class 7 Science Part-2 LBA Marathi</span>
+          </a>
+          <a class="sg7engsa2-link-item" href="https://smartguruji.net/2026/10/class-7-maths-part-2-lba-questions-model-answers-marathi.html" target="_blank" rel="noopener">
+            इयत्ता 7वी गणित प्रकाश भाग-2 LBA प्रश्नोत्तरे
+            <span class="sg7engsa2-link-sub">Class 7 Maths Part-2 LBA Marathi</span>
+          </a>
+          <a class="sg7engsa2-link-item" href="https://smartguruji.in/2026/09/sa-1-question-papers-2026-27-class-1-to-8.html" target="_blank" rel="noopener">
+            1ली ते 8वी SA-1 प्रश्नपत्रिका 2026-27
+            <span class="sg7engsa2-link-sub">सर्व वर्गाच्या सर्व विषयांच्या प्रश्नपत्रिका</span>
+          </a>
+        </div>
+      </aside>
+
+    </div>
   </div>
 
-  <!-- 1. MARATHI MEDIUM -->
-  <section class="sgfln26-medium sgfln26-marathi" aria-label="Marathi Medium resources">
-    <div class="sgfln26-medium-head"><h3>1. मराठी माध्यम</h3><span>MARATHI MEDIUM</span></div>
-    <div class="sgfln26-medium-body">
+  <script>
+    (function () {
+      'use strict';
 
-      <details class="sgfln26-subject" open>
-        <summary>📘 मराठी विषय</summary>
-        <div class="sgfln26-subject-content">
-          <details class="sgfln26-category" open>
-            <summary>📝 प्रश्नपत्रिका (Question Papers)</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/09/fln-question-paper-marathi.html" target="_blank" rel="noopener">मराठी FLN LO-1 प्रश्नपत्रिका <small>इयत्ता 4 ते 10</small></a>
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/marathi-fln-lo-2-3-4-question-paper-generator.html" target="_blank" rel="noopener">मराठी FLN LO-2, LO-3, LO-4 प्रश्नपत्रिका <small>इयत्ता 4 ते 10</small></a>
-            </div>
-          </details>
-          <details class="sgfln26-category">
-            <summary>📄 सरावपत्रिका (Practice Sheets)</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/fln-marathi-practice-sheet-generator-2026-27-class-4-to-10.html" target="_blank" rel="noopener">मराठी FLN सरावपत्रिका जनरेटर <small>2026–27 • इयत्ता 4 ते 10</small></a>
-            </div>
-          </details>
-          <details class="sgfln26-category">
-            <summary>📅 कृती आराखडा (Action Plan)</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/09/fln-action-plan-generator-marathi-lo1-class-4-to-10.html" target="_blank" rel="noopener">मराठी FLN LO-1 कृती आराखडा <small>इयत्ता 4 ते 10</small></a>
-            </div>
-          </details>
-        </div>
-      </details>
+      /* =====================================================================
+         INLINE HIGH-CONTRAST SVGs (Matching Uploaded MQP Picture Question Q15)
+         ===================================================================== */
+      var SCHOOL_LOGO_SVG =
+        '<svg class="sg7engsa2-logo-svg" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+        '<circle cx="32" cy="32" r="29" fill="#ffffff" stroke="#1e293b" stroke-width="2.4"/>' +
+        '<circle cx="32" cy="32" r="24" fill="none" stroke="#1e293b" stroke-width="1"/>' +
+        '<path d="M16 39 Q32 32 48 39 L48 22 Q32 16 16 22 Z" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.8"/>' +
+        '<line x1="32" y1="19" x2="32" y2="36" stroke="#1e293b" stroke-width="1.6"/>' +
+        '<text x="32" y="51" font-size="8.5" font-weight="800" text-anchor="middle" fill="#1e293b" font-family="Noto Sans, sans-serif">EDU</text>' +
+        '</svg>';
 
-      <details class="sgfln26-subject">
-        <summary>📗 इंग्रजी विषय</summary>
-        <div class="sgfln26-subject-content">
-          <details class="sgfln26-category">
-            <summary>📄 सरावपत्रिका (Worksheets)</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/english-fln-worksheet-generator-classes-4-to-10-lo1-to-lo4.html" target="_blank" rel="noopener">English FLN Worksheet Generator <small>LO-1 ते LO-4 • Classes 4 to 10</small></a>
-            </div>
-          </details>
-          <details class="sgfln26-category">
-            <summary>📝 प्रश्नपत्रिका (Question Papers)</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/09/class-4-to-10-english-fln-lba-question-paper.html" target="_blank" rel="noopener">इंग्रजी FLN LBA प्रश्नपत्रिका <small>इयत्ता 4 ते 10</small></a>
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/fln-english-question-paper-generator-lo-2-lo-3-lo-4-classes-4-10.html" target="_blank" rel="noopener">इंग्रजी FLN LO-2, LO-3, LO-4 प्रश्नपत्रिका <small>इयत्ता 4 ते 10</small></a>
-            </div>
-          </details>
-          <details class="sgfln26-category">
-            <summary>📅 कृती आराखडा (Action Plan)</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/fln-english-action-plan-generator-2026-27-classes-4-to-10.html" target="_blank" rel="noopener">इंग्रजी FLN कृती आराखडा <small>2026–27 • इयत्ता 4 ते 10</small></a>
-            </div>
-          </details>
-        </div>
-      </details>
+      var SVG_FEEDING_ANIMALS =
+        '<svg viewBox="0 0 460 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Children feeding animals and birds in a park">' +
+        '<rect x="1" y="1" width="458" height="168" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>' +
+        '<!-- City skyline & park fence -->' +
+        '<rect x="18" y="18" width="24" height="44" fill="#f3f4f6" stroke="#444444" stroke-width="1"/>' +
+        '<rect x="46" y="10" width="28" height="52" fill="#f3f4f6" stroke="#444444" stroke-width="1"/>' +
+        '<rect x="360" y="14" width="28" height="48" fill="#f3f4f6" stroke="#444444" stroke-width="1"/>' +
+        '<rect x="394" y="22" width="24" height="40" fill="#f3f4f6" stroke="#444444" stroke-width="1"/>' +
+        '<path d="M1 72 Q120 44 230 66 Q340 82 459 58 L459 88 L1 88 Z" fill="#f3f4f6" stroke="#111111" stroke-width="1.2"/>' +
+        '<line x1="1" y1="88" x2="459" y2="88" stroke="#111111" stroke-width="1.4"/>' +
+        '<!-- Flying pigeons -->' +
+        '<path d="M108 30 Q116 20 124 30 Q132 20 140 30" fill="none" stroke="#111111" stroke-width="1.6"/>' +
+        '<path d="M295 26 Q303 16 311 26 Q319 16 327 26" fill="none" stroke="#111111" stroke-width="1.6"/>' +
+        '<!-- Girl 1 pouring milk for kitten -->' +
+        '<circle cx="72" cy="102" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>' +
+        '<line x1="72" y1="111" x2="72" y2="136" stroke="#111111" stroke-width="1.8"/>' +
+        '<line x1="72" y1="118" x2="96" y2="128" stroke="#111111" stroke-width="1.6"/>' +
+        '<line x1="72" y1="136" x2="62" y2="152" stroke="#111111" stroke-width="1.8"/>' +
+        '<line x1="72" y1="136" x2="84" y2="152" stroke="#111111" stroke-width="1.8"/>' +
+        '<ellipse cx="106" cy="148" rx="14" ry="5" fill="#e5e7eb" stroke="#111111" stroke-width="1.4"/>' +
+        '<circle cx="36" cy="136" r="7" fill="#f8fafc" stroke="#111111" stroke-width="1.4"/>' +
+        '<ellipse cx="36" cy="148" rx="11" ry="6" fill="#f8fafc" stroke="#111111" stroke-width="1.4"/>' +
+        '<text x="36" y="164" font-size="9" text-anchor="middle" fill="#111111" font-family="Noto Sans, sans-serif">Cat</text>' +
+        '<!-- Woman pouring food into bowl for dogs -->' +
+        '<circle cx="178" cy="96" r="10" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>' +
+        '<line x1="178" y1="106" x2="178" y2="135" stroke="#111111" stroke-width="1.8"/>' +
+        '<line x1="178" y1="114" x2="154" y2="126" stroke="#111111" stroke-width="1.6"/>' +
+        '<line x1="178" y1="135" x2="168" y2="152" stroke="#111111" stroke-width="1.8"/>' +
+        '<line x1="178" y1="135" x2="190" y2="152" stroke="#111111" stroke-width="1.8"/>' +
+        '<ellipse cx="150" cy="148" rx="15" ry="5" fill="#e5e7eb" stroke="#111111" stroke-width="1.4"/>' +
+        '<!-- Boy giving water to puppy -->' +
+        '<circle cx="292" cy="106" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>' +
+        '<line x1="292" y1="115" x2="292" y2="138" stroke="#111111" stroke-width="1.8"/>' +
+        '<line x1="292" y1="122" x2="270" y2="132" stroke="#111111" stroke-width="1.6"/>' +
+        '<line x1="292" y1="138" x2="282" y2="152" stroke="#111111" stroke-width="1.8"/>' +
+        '<line x1="292" y1="138" x2="304" y2="152" stroke="#111111" stroke-width="1.8"/>' +
+        '<ellipse cx="264" cy="148" rx="13" ry="5" fill="#e5e7eb" stroke="#111111" stroke-width="1.4"/>' +
+        '<!-- Dog & Girl 2 on right -->' +
+        '<ellipse cx="352" cy="138" rx="18" ry="8" fill="#f8fafc" stroke="#111111" stroke-width="1.4"/>' +
+        '<circle cx="372" cy="132" r="6" fill="#f8fafc" stroke="#111111" stroke-width="1.4"/>' +
+        '<line x1="342" y1="145" x2="342" y2="154" stroke="#111111" stroke-width="1.5"/>' +
+        '<line x1="362" y1="145" x2="362" y2="154" stroke="#111111" stroke-width="1.5"/>' +
+        '<circle cx="412" cy="102" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>' +
+        '<line x1="412" y1="111" x2="412" y2="138" stroke="#111111" stroke-width="1.8"/>' +
+        '<line x1="412" y1="118" x2="394" y2="134" stroke="#111111" stroke-width="1.6"/>' +
+        '<line x1="412" y1="138" x2="404" y2="154" stroke="#111111" stroke-width="1.8"/>' +
+        '<line x1="412" y1="138" x2="422" y2="154" stroke="#111111" stroke-width="1.8"/>' +
+        '<ellipse cx="392" cy="150" rx="13" ry="5" fill="#e5e7eb" stroke="#111111" stroke-width="1.4"/>' +
+        '<text x="230" y="165" font-size="9.5" font-weight="700" text-anchor="middle" fill="#111111" font-family="Noto Sans, sans-serif">Children feeding stray dogs, cats and birds in a park</text>' +
+        '</svg>';
 
-      <details class="sgfln26-subject">
-        <summary>📙 गणित विषय</summary>
-        <div class="sgfln26-subject-content">
-          <details class="sgfln26-category">
-            <summary>📝 प्रश्नपत्रिका (Question Papers)</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/fln-maths-question-paper-generator-marathi.html" target="_blank" rel="noopener">गणित FLN प्रश्नपत्रिका <small>इयत्ता 4 ते 10</small></a>
-            </div>
-          </details>
-          <details class="sgfln26-category">
-            <summary>📄 सरावपत्रिका (Practice Sheets)</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/fln-maths-practice-sheet-generator-class-4-to-10-2026-27-marathi.html" target="_blank" rel="noopener">गणित FLN सरावपत्रिका जनरेटर <small>2026–27 • इयत्ता 4 ते 10</small></a>
-            </div>
-          </details>
-          <details class="sgfln26-category">
-            <summary>📅 कृती आराखडा (Action Plan)</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/fln-maths-action-plan-generator-marathi-2026-27.html" target="_blank" rel="noopener">गणित FLN कृती आराखडा <small>2026–27 • इयत्ता 4 ते 10</small></a>
-            </div>
-          </details>
-        </div>
-      </details>
-    </div>
-  </section>
+      var SVG_TREE_PLANTING =
+        '<svg viewBox="0 0 460 165" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Children planting trees in school garden">' +
+        '<rect x="1" y="1" width="458" height="163" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>' +
+        '<circle cx="52" cy="34" r="15" fill="none" stroke="#111111" stroke-width="1.6"/>' +
+        '<line x1="1" y1="136" x2="459" y2="136" stroke="#111111" stroke-width="1.5"/>' +
+        '<!-- Big tree -->' +
+        '<rect x="52" y="88" width="14" height="48" fill="#e5e7eb" stroke="#111111" stroke-width="1.4"/>' +
+        '<circle cx="59" cy="74" r="24" fill="#f3f4f6" stroke="#111111" stroke-width="1.5"/>' +
+        '<!-- Child planting sapling -->' +
+        '<circle cx="176" cy="76" r="10" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>' +
+        '<line x1="176" y1="86" x2="176" y2="116" stroke="#111111" stroke-width="1.8"/>' +
+        '<line x1="176" y1="96" x2="204" y2="108" stroke="#111111" stroke-width="1.6"/>' +
+        '<line x1="176" y1="116" x2="166" y2="136" stroke="#111111" stroke-width="1.8"/>' +
+        '<line x1="176" y1="116" x2="186" y2="136" stroke="#111111" stroke-width="1.8"/>' +
+        '<line x1="224" y1="112" x2="224" y2="136" stroke="#111111" stroke-width="1.8"/>' +
+        '<ellipse cx="217" cy="110" rx="8" ry="4" fill="#f3f4f6" stroke="#111111" stroke-width="1.3"/>' +
+        '<ellipse cx="231" cy="110" rx="8" ry="4" fill="#f3f4f6" stroke="#111111" stroke-width="1.3"/>' +
+        '<!-- Child watering sapling -->' +
+        '<circle cx="288" cy="76" r="10" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>' +
+        '<line x1="288" y1="86" x2="288" y2="116" stroke="#111111" stroke-width="1.8"/>' +
+        '<line x1="288" y1="96" x2="256" y2="106" stroke="#111111" stroke-width="1.6"/>' +
+        '<line x1="288" y1="116" x2="278" y2="136" stroke="#111111" stroke-width="1.8"/>' +
+        '<line x1="288" y1="116" x2="298" y2="136" stroke="#111111" stroke-width="1.8"/>' +
+        '<rect x="242" y="100" width="16" height="12" fill="#e5e7eb" stroke="#111111" stroke-width="1.3"/>' +
+        '<text x="368" y="60" font-size="12" font-weight="800" text-anchor="middle" fill="#111111" font-family="Noto Sans, sans-serif">PLANT TREES</text>' +
+        '<text x="368" y="78" font-size="11" font-weight="700" text-anchor="middle" fill="#111111" font-family="Noto Sans, sans-serif">SAVE NATURE</text>' +
+        '<text x="230" y="155" font-size="9.5" font-weight="700" text-anchor="middle" fill="#111111" font-family="Noto Sans, sans-serif">Students planting and watering saplings in a garden</text>' +
+        '</svg>';
 
-  <!-- 2. KANNADA MEDIUM -->
-  <section class="sgfln26-medium sgfln26-kannada" aria-label="Kannada Medium resources">
-    <div class="sgfln26-medium-head"><h3>2. ಕನ್ನಡ ಮಾಧ್ಯಮ / कन्नड माध्यम</h3><span>KANNADA MEDIUM</span></div>
-    <div class="sgfln26-medium-body">
+      /* =====================================================================
+         VERIFIED QUESTION BANK — CLASS 7 SECOND LANGUAGE ENGLISH (SA-2)
+         Strictly aligned with:
+         - Uploaded SA-2 Model Question Paper (March 2026, 40 Marks, 24 Qs)
+         - Uploaded Chapterwise Weightage Chart (9 Units: 4 Prose, 4 Poetry, 1 Supp.)
+         ===================================================================== */
+      var BANK = {
+        /* Section I: MCQs — 1 Mark each */
+        sec1_mcq: [
+          {
+            id: 'm1', unit: 'The Wonder Bowl', area: 'Prose', obj: 'Knowledge', diff: 'easy',
+            q: 'Baucis placed _____________ on the table.',
+            opts: ['A) coffee', 'B) water', 'C) milk', 'D) tea'],
+            ans: 'C) milk'
+          },
+          {
+            id: 'm2', unit: 'The Wonder Bowl', area: 'Prose', obj: 'Understanding', diff: 'easy',
+            q: 'The word relating to God or heaven is _____________.',
+            opts: ['A) divine', 'B) threat', 'C) anger', 'D) proud'],
+            ans: 'A) divine'
+          },
+          {
+            id: 'm3', unit: 'Dear Grandma and Grandpa', area: 'Poetry', obj: 'Knowledge', diff: 'easy',
+            q: 'In the poem, the poet says that his heart belongs to _____________.',
+            opts: ['A) mother', 'B) grandma and grandpa', 'C) father', 'D) sister'],
+            ans: 'B) grandma and grandpa'
+          },
+          {
+            id: 'm4', unit: 'The Wonder Bowl', area: 'Prose', obj: 'Understanding', diff: 'easy',
+            q: 'The school begins _____________ today. (Choose the correct preposition)',
+            opts: ['A) about', 'B) in', 'C) over', 'D) from'],
+            ans: 'D) from'
+          },
+          {
+            id: 'm5', unit: 'The Wonder Bowl', area: 'Prose', obj: 'Knowledge', diff: 'easy',
+            q: 'Philemon and Baucis were a _____________ old couple.',
+            opts: ['A) rich and proud', 'B) poor and kind', 'C) young and angry', 'D) selfish and cruel'],
+            ans: 'B) poor and kind'
+          },
+          {
+            id: 'm6', unit: 'Journey to the Top', area: 'Prose', obj: 'Knowledge', diff: 'easy',
+            q: 'Bachendri Pal was the first Indian woman to climb _____________.',
+            opts: ['A) Mount Kilimanjaro', 'B) Mount Everest', 'C) Mount Fuji', 'D) Kanchenjunga'],
+            ans: 'B) Mount Everest'
+          },
+          {
+            id: 'm7', unit: 'Nest with Grandparents', area: 'Prose', obj: 'Knowledge', diff: 'medium',
+            q: 'Anjali’s grandparents came to live with her family from _____________.',
+            opts: ['A) Delhi', 'B) Mumbai', 'C) Pune', 'D) Mysuru'],
+            ans: 'C) Pune'
+          },
+          {
+            id: 'm8', unit: 'Wealth and Values', area: 'Prose', obj: 'Knowledge', diff: 'easy',
+            q: 'Mr. Balaji was a wealthy businessman who had _____________ sons.',
+            opts: ['A) two', 'B) three', 'C) four', 'D) five'],
+            ans: 'A) two'
+          },
+          {
+            id: 'm9', unit: 'Abou Ben Adhem', area: 'Poetry', obj: 'Knowledge', diff: 'medium',
+            q: 'In the poem ‘Abou Ben Adhem’, the angel was writing in a book of _____________.',
+            opts: ['A) silver', 'B) gold', 'C) iron', 'D) paper'],
+            ans: 'B) gold'
+          },
+          {
+            id: 'm10', unit: 'The Quarrel', area: 'Poetry', obj: 'Understanding', diff: 'easy',
+            q: 'In the poem ‘The Quarrel’, the poet quarrelled with her _____________.',
+            opts: ['A) sister', 'B) friend', 'C) brother', 'D) neighbour'],
+            ans: 'C) brother'
+          }
+        ],
 
-      <details class="sgfln26-subject" open>
-        <summary>📘 ಕನ್ನಡ विषय (Kannada)</summary>
-        <div class="sgfln26-subject-content">
-          <details class="sgfln26-category" open>
-            <summary>📝 ಪ್ರಶ್ನೆಪತ್ರಿಕೆ (Question Papers)</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/12/fln-kannada-question-paper-generator-class-4-to-10.html" target="_blank" rel="noopener">ಕನ್ನಡ FLN ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ಜನರೇಟರ್ <small>LO-1 ರಿಂದ LO-4 • ತರಗತಿ 4 ರಿಂದ 10</small></a>
-            </div>
-          </details>
-          <details class="sgfln26-category">
-            <summary>📅 ಕ್ರಿಯಾ ಯೋಜನೆ (Action Plan)</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/12/fln-kannada-action-plan-generator-class-4-to-10.html" target="_blank" rel="noopener">ಕನ್ನಡ FLN ಕ್ರಿಯಾ ಯೋಜನೆ <small>ತರಗತಿ 4 ರಿಂದ 10</small></a>
-            </div>
-          </details>
-        </div>
-      </details>
+        /* Section II: Fill in the blanks / Grammar — 1 Mark each */
+        sec2_fib: [
+          {
+            id: 'f1', unit: 'Nest with Grandparents', area: 'Prose', obj: 'Knowledge', diff: 'easy',
+            q: 'Mother’s sister is called as _____________.',
+            ans: 'aunt (maternal aunt)'
+          },
+          {
+            id: 'f2', unit: 'The Wonder Bowl', area: 'Prose', obj: 'Understanding', diff: 'easy',
+            q: 'Some students are <u>regular</u> to the class, but some are _____________. (Write the correct antonym for the underlined word)',
+            ans: 'irregular'
+          },
+          {
+            id: 'f3', unit: 'Nest with Grandparents', area: 'Prose', obj: 'Understanding', diff: 'easy',
+            q: 'They walk _____________ (quick). (Write the correct adverb form)',
+            ans: 'quickly'
+          },
+          {
+            id: 'f4', unit: 'The Wonder Bowl', area: 'Prose', obj: 'Understanding', diff: 'medium',
+            q: 'The dog is _____________ (bark) for half an hour. (Fill in the blank with verb in present continuous tense)',
+            ans: 'barking'
+          },
+          {
+            id: 'f5', unit: 'Nest with Grandparents', area: 'Prose', obj: 'Knowledge', diff: 'easy',
+            q: 'Father’s father is called as _____________.',
+            ans: 'grandfather'
+          },
+          {
+            id: 'f6', unit: 'Wealth and Values', area: 'Prose', obj: 'Understanding', diff: 'easy',
+            q: 'Gagan was <u>kind</u>, but Rahul was _____________. (Write the correct antonym for the underlined word)',
+            ans: 'unkind (or cruel)'
+          },
+          {
+            id: 'f7', unit: 'Journey to the Top', area: 'Prose', obj: 'Understanding', diff: 'medium',
+            q: 'She spoke _____________ (polite) to everyone. (Write the correct adverb form)',
+            ans: 'politely'
+          },
+          {
+            id: 'f8', unit: 'The Wonder Bowl', area: 'Prose', obj: 'Understanding', diff: 'easy',
+            q: 'The children are _____________ (play) in the garden. (Fill in the blank with present continuous tense)',
+            ans: 'playing'
+          }
+        ],
 
-      <details class="sgfln26-subject">
-        <summary>📗 ಇಂಗ್ಲಿಷ್ ವಿಷಯ (English)</summary>
-        <div class="sgfln26-subject-content">
-          <details class="sgfln26-category">
-            <summary>📄 सरावपत्रिका / Worksheet</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/english-fln-worksheet-generator-classes-4-to-10-lo1-to-lo4.html" target="_blank" rel="noopener">English FLN Worksheet Generator <small>LO-1 ते LO-4 • Classes 4 to 10</small></a>
-            </div>
-          </details>
-          <details class="sgfln26-category">
-            <summary>📝 ಪ್ರಶ್ನೆಪತ್ರಿಕೆ (Question Papers)</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/09/class-4-to-10-english-fln-lba-question-paper.html" target="_blank" rel="noopener">English FLN LBA Question Paper <small>Classes 4 to 10</small></a>
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/fln-english-question-paper-generator-lo-2-lo-3-lo-4-classes-4-10.html" target="_blank" rel="noopener">English FLN LO-2, LO-3, LO-4 Question Paper <small>Classes 4 to 10</small></a>
-            </div>
-          </details>
-          <details class="sgfln26-category">
-            <summary>📅 ಕ್ರಿಯಾ ಯೋಜನೆ (Action Plan)</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/12/fln-english-maths-action-plan-generator-class-4-to-10.html" target="_blank" rel="noopener">English &amp; Maths Action Plan <small>Classes 4 to 10</small></a>
-            </div>
-          </details>
-        </div>
-      </details>
+        /* Section III: Answer in one or two sentences — 1 Mark each */
+        sec3_vsa: [
+          {
+            id: 'v1', unit: 'Abou Ben Adhem', area: 'Poetry', obj: 'Knowledge', diff: 'easy',
+            q: 'Who has written the poem ‘Abou Ben Adhem’?',
+            ans: 'Leigh Hunt has written the poem ‘Abou Ben Adhem’.'
+          },
+          {
+            id: 'v2', unit: 'The Wonder Bowl', area: 'Prose', obj: 'Knowledge', diff: 'easy',
+            q: 'What did Philemon say to his wife?',
+            ans: 'Philemon told his wife Baucis that the poor travellers looked very tired and hungry, and asked her to welcome them and give them food.'
+          },
+          {
+            id: 'v3', unit: 'Nest with Grandparents', area: 'Prose', obj: 'Understanding', diff: 'easy',
+            q: 'Rearrange these words in dictionary order: hide, hunt, heat, hair.',
+            ans: 'hair, heat, hide, hunt'
+          },
+          {
+            id: 'v4', unit: 'The Quarrel', area: 'Poetry', obj: 'Application', diff: 'easy',
+            q: 'With whom do you quarrel the most in your home?',
+            ans: 'I quarrel the most with my brother / sister at home. (Any relevant personal response)'
+          },
+          {
+            id: 'v5', unit: 'Wealth and Values', area: 'Prose', obj: 'Knowledge', diff: 'easy',
+            q: 'Who were the two sons of Mr. Balaji?',
+            ans: 'Rahul and Gagan were the two sons of Mr. Balaji.'
+          },
+          {
+            id: 'v6', unit: 'Journey to the Top', area: 'Prose', obj: 'Knowledge', diff: 'easy',
+            q: 'Where was Bachendri Pal born?',
+            ans: 'Bachendri Pal was born in Nakuri village in Uttarkashi district of Uttarakhand.'
+          },
+          {
+            id: 'v7', unit: 'Nest with Grandparents', area: 'Prose', obj: 'Understanding', diff: 'easy',
+            q: 'Rearrange these words in dictionary order: nest, nice, name, noon.',
+            ans: 'name, nest, nice, noon'
+          },
+          {
+            id: 'v8', unit: 'The Quarrel', area: 'Poetry', obj: 'Knowledge', diff: 'easy',
+            q: 'Who wrote the poem ‘The Quarrel’?',
+            ans: 'Eleanor Farjeon wrote the poem ‘The Quarrel’.'
+          }
+        ],
 
-      <details class="sgfln26-subject">
-        <summary>📙 ಗಣಿತ ವಿಷಯ (Mathematics)</summary>
-        <div class="sgfln26-subject-content">
-          <details class="sgfln26-category">
-            <summary>📝 ಪ್ರಶ್ನೆಪತ್ರಿಕೆ (Question Papers)</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/12/fln-maths-question-paper-generator-class-4-to-10-kannada.html" target="_blank" rel="noopener">ಗಣಿತ FLN ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ಜನರೇಟರ್ <small>LO-1 ರಿಂದ LO-4 • ತರಗತಿ 4 ರಿಂದ 10</small></a>
-            </div>
-          </details>
-          <details class="sgfln26-category">
-            <summary>📅 ಕ್ರಿಯಾ ಯೋಜನೆ (Action Plan)</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/12/fln-kannada-maths-action-plan-generator-class-4-to-10.html" target="_blank" rel="noopener">ಗಣಿತ FLN ಕ್ರಿಯಾ ಯೋಜನೆ <small>ತರಗತಿ 4 ರಿಂದ 10</small></a>
-            </div>
-          </details>
-        </div>
-      </details>
-    </div>
-  </section>
+        /* Section IV: Read the extracts and answer — 2 Marks each */
+        sec4_extracts: [
+          {
+            id: 'e1', unit: 'Wealth and Values', area: 'Prose', obj: 'Understanding', diff: 'easy',
+            q: '“I need my share. I want to visit places all over the world.”',
+            subq: ['a) Who is ‘I’ referred to?', 'b) Whom was it said to?'],
+            ans: 'a) ‘I’ refers to Rahul (the younger son).\nb) It was said to his father, Mr. Balaji.'
+          },
+          {
+            id: 'e2', unit: 'Abou Ben Adhem', area: 'Poetry', obj: 'Understanding', diff: 'easy',
+            q: '“What writest thou?”',
+            subq: ['a) Who said this?', 'b) Who was it said to?'],
+            ans: 'a) Abou Ben Adhem said this.\nb) It was said to the angel.'
+          },
+          {
+            id: 'e3', unit: 'The Wonder Bowl', area: 'Prose', obj: 'Understanding', diff: 'medium',
+            q: '“We are poor folk, but you are welcome to whatever we have.”',
+            subq: ['a) Who said these words?', 'b) Who were welcomed?'],
+            ans: 'a) Philemon (and Baucis) said these words.\nb) The two tired strangers (heavenly guests) were welcomed.'
+          },
+          {
+            id: 'e4', unit: 'Nest with Grandparents', area: 'Prose', obj: 'Understanding', diff: 'medium',
+            q: '“Why do Dada and Dadi have to shift here? I will lose my room!”',
+            subq: ['a) Who asked this question?', 'b) Why was the speaker upset?'],
+            ans: 'a) Anjali asked this question.\nb) She was upset because she had to give up her room for her grandparents.'
+          }
+        ],
 
-  <!-- 3. ENGLISH MEDIUM -->
-  <section class="sgfln26-medium sgfln26-english" aria-label="English Medium resources">
-    <div class="sgfln26-medium-head"><h3>3. English Medium</h3><span>ENGLISH MEDIUM</span></div>
-    <div class="sgfln26-medium-body">
+        /* Section V: Short Answer / Grammar / Picture Description — 2 Marks each */
+        sec5_picture: [
+          {
+            id: 'pic1', unit: 'Mountain Climbing', area: 'Poetry', obj: 'Application', diff: 'easy',
+            isPicture: true,
+            svg: SVG_FEEDING_ANIMALS,
+            q: 'Observe the picture and write in two or three sentences about it in your own words.',
+            ans: 'In this picture, children and a woman are kindly feeding stray dogs, cats, and pigeons in a park. They are giving food and clean water to the hungry animals in bowls. The picture teaches us to show love, care, and kindness towards animals and birds.'
+          },
+          {
+            id: 'pic2', unit: 'Mountain Climbing', area: 'Poetry', obj: 'Application', diff: 'easy',
+            isPicture: true,
+            svg: SVG_TREE_PLANTING,
+            q: 'Observe the picture and write in two or three sentences about it in your own words.',
+            ans: 'In this picture, students are planting a young sapling and watering it in a garden. There is a big green tree and a bright sun in the sky. This picture gives us the message to plant more trees and save nature.'
+          }
+        ],
 
-      <details class="sgfln26-subject" open>
-        <summary>📘 English Subject</summary>
-        <div class="sgfln26-subject-content">
-          <details class="sgfln26-category" open>
-            <summary>📄 Worksheets / Practice Sheets</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/english-fln-worksheet-generator-classes-4-to-10-lo1-to-lo4.html" target="_blank" rel="noopener">English FLN Worksheet Generator <small>LO-1 to LO-4 • Classes 4 to 10</small></a>
-            </div>
-          </details>
-          <details class="sgfln26-category">
-            <summary>📝 Question Papers</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/09/class-4-to-10-english-fln-lba-question-paper.html" target="_blank" rel="noopener">English FLN LBA Question Paper <small>Classes 4 to 10</small></a>
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/fln-english-question-paper-generator-lo-2-lo-3-lo-4-classes-4-10.html" target="_blank" rel="noopener">English FLN LO-2, LO-3, LO-4 Question Paper <small>Classes 4 to 10</small></a>
-            </div>
-          </details>
-          <details class="sgfln26-category">
-            <summary>📅 Action Plan</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/12/fln-english-maths-action-plan-generator-class-4-to-10.html" target="_blank" rel="noopener">English &amp; Maths FLN Action Plan <small>Classes 4 to 10</small></a>
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/11/fln-english-action-plan-generator-2026-27-classes-4-to-10.html" target="_blank" rel="noopener">English FLN Action Plan <small>2026–27 • Classes 4 to 10</small></a>
-            </div>
-          </details>
-        </div>
-      </details>
+        sec5_sa: [
+          {
+            id: 'sa1', unit: 'Journey to the Top', area: 'Prose', obj: 'Understanding', diff: 'medium',
+            q: 'Rearrange the jumbled words to make meaningful sentences:\na) expedition / was / Bachendri Pal / selected / for / Everest / Indian / the\nb) faced / challenges / Bachendri Pal / many',
+            ans: 'a) Bachendri Pal was selected for the Indian Everest expedition.\nb) Bachendri Pal faced many challenges.'
+          },
+          {
+            id: 'sa2', unit: 'The Wonder Bowl', area: 'Prose', obj: 'Understanding', diff: 'easy',
+            q: 'Why could the couple hardly sleep?',
+            ans: 'The couple could hardly sleep because they were amazed by the miracle of the wonder bowl that never ran out of milk, and they realized their guests were divine beings.'
+          },
+          {
+            id: 'sa3', unit: 'Pandora’s Box', area: 'Supplementary', obj: 'Understanding', diff: 'medium',
+            q: 'According to you, what harm did Pandora bring through her curiosity?',
+            ans: 'Because of her curiosity, Pandora opened the forbidden box and released all kinds of evils, troubles, sorrows, and diseases into the world. However, Hope remained inside to comfort mankind.'
+          },
+          {
+            id: 'sa4', unit: 'Mountain Climbing', area: 'Poetry', obj: 'Understanding', diff: 'easy',
+            q: 'Write the given words in the -ing form: (ache, tackle, stay, jump)',
+            ans: 'ache → aching | tackle → tackling | stay → staying | jump → jumping'
+          },
+          {
+            id: 'sa5', unit: 'Nest with Grandparents', area: 'Prose', obj: 'Understanding', diff: 'medium',
+            q: 'What was the change in Anjali’s family after her grandparents went to Rita’s place?',
+            ans: 'After her grandparents went to Rita Bua’s place, Anjali’s house became quiet and lonely. Anjali missed her Dada’s help with studies and her Dadi’s warm love and tasty food.'
+          },
+          {
+            id: 'sa6', unit: 'Dear Grandma and Grandpa', area: 'Poetry', obj: 'Appreciation', diff: 'easy',
+            q: 'What qualities do you learn from your grandparents?',
+            ans: 'From our grandparents, we learn love, patience, kindness, honesty, respect for elders, and good moral values.'
+          },
+          {
+            id: 'sa7', unit: 'Wealth and Values', area: 'Prose', obj: 'Understanding', diff: 'medium',
+            q: 'How were Rahul and Gagan different from each other?',
+            ans: 'Gagan was hardworking, responsible, and stayed with his father to help in the business. Rahul was careless and spendthrift; he took his share of wealth and wasted it.'
+          },
+          {
+            id: 'sa8', unit: 'Mountain Climbing', area: 'Poetry', obj: 'Understanding', diff: 'medium',
+            q: 'What difficulties does a mountain climber face while climbing a mountain?',
+            ans: 'A mountain climber faces steep rocky paths, cold wind, shortness of breath, aching muscles, and tiredness, yet keeps moving upward with determination.'
+          },
+          {
+            id: 'sa9', unit: 'Journey to the Top', area: 'Prose', obj: 'Knowledge', diff: 'medium',
+            q: 'How did Bachendri Pal achieve her dream of climbing Mount Everest?',
+            ans: 'Bachendri Pal trained hard at the Nehru Institute of Mountaineering, overcame poverty and opposition, and reached the summit of Mount Everest on 23 May 1984.'
+          },
+          {
+            id: 'sa10', unit: 'Pandora’s Box', area: 'Supplementary', obj: 'Understanding', diff: 'easy',
+            q: 'What remained inside Pandora’s box after all the evils flew out?',
+            ans: 'After all the evils and troubles flew out of Pandora’s box, a gentle spirit named ‘Hope’ remained inside to give strength and comfort to people.'
+          },
+          {
+            id: 'sa11', unit: 'Mountain Climbing', area: 'Poetry', obj: 'Understanding', diff: 'easy',
+            q: 'Write the given words in the -ing form: (climb, smile, run, write)',
+            ans: 'climb → climbing | smile → smiling | run → running | write → writing'
+          }
+        ],
 
-      <details class="sgfln26-subject">
-        <summary>📙 Mathematics Subject</summary>
-        <div class="sgfln26-subject-content">
-          <details class="sgfln26-category">
-            <summary>📄 Practice Sheets</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/12/fln-mathematics-practice-sheet-generator-classes-4-to-10.html" target="_blank" rel="noopener">FLN Mathematics Practice Sheet Generator <small>Classes 4 to 10</small></a>
-            </div>
-          </details>
-          <details class="sgfln26-category">
-            <summary>📝 Question Papers</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/12/fln-maths-question-paper-generator-lo1-to-lo4-classes-4-to-10.html" target="_blank" rel="noopener">FLN Mathematics Question Paper Generator <small>LO-1 to LO-4 • Classes 4 to 10</small></a>
-            </div>
-          </details>
-          <details class="sgfln26-category">
-            <summary>📅 Action Plan</summary>
-            <div class="sgfln26-link-list">
-              <a class="sgfln26-link" href="https://smartguruji.in/2026/12/fln-english-maths-action-plan-generator-class-4-to-10.html" target="_blank" rel="noopener">English &amp; Maths FLN Action Plan <small>Classes 4 to 10</small></a>
-            </div>
-          </details>
-        </div>
-      </details>
-    </div>
-  </section>
+        /* Section VI - Q23: Complete Poem + Rhyming Words (2 + 2 = 4 Marks, Internal Choice) */
+        sec6_poem: [
+          {
+            id: 'pm1', unit: 'Dear Grandma and Grandpa', area: 'Poetry', obj: 'Appreciation', diff: 'medium',
+            opt1: 'a) Abou Ben Adhem (may his tribe increase!)\n____________________________________________\nAnd saw, within the moonlight in his room,\n____________________________________________\n_____________________________________ bloom.\nb) Write two pairs of rhyming words from the stanza.',
+            opt2: 'a) If we really need a hug or two,\n____________________________________________\nGiving hugs is what grandparents do best,\n______________________________________ rest.\nb) Write two pairs of rhyming words from the stanza.',
+            ans: 'Option 1 (Abou Ben Adhem):\na) Abou Ben Adhem (may his tribe increase!)\nAwoke one night from a deep dream of peace,\nAnd saw, within the moonlight in his room,\nMaking it rich, and like a lily in bloom.\nb) Rhyming words: increase – peace, room – bloom.\n\nOption 2 (Dear Grandma and Grandpa):\na) If we really need a hug or two,\nYou are always there to comfort us through,\nGiving hugs is what grandparents do best,\nYou are sweeter and kinder than all the rest.\nb) Rhyming words: two – through, best – rest.'
+          }
+        ],
 
-  <div class="sgfln26-note">
-    <strong>टीप:</strong> काही जनरेटर एकापेक्षा अधिक विषयांसाठी संयुक्त आहेत. त्यामुळे English &amp; Maths Action Plan संबंधित दोन्ही विषयांखाली दाखवला आहे. वापरकर्त्याने दिलेल्या यादीतील एकसारख्या URL ची पुनरावृत्ती टाळली आहे.
-  </div>
-  <footer class="sgfln26-footer">© SmartGuruji | FLN Resources 2026–27</footer>
-</div>
+        /* Section VI - Q24: Poster / Recipe Comprehension (4 × 1 = 4 Marks) */
+        sec6_poster: [
+          {
+            id: 'pst1', unit: 'Journey to the Top', area: 'Prose', obj: 'Application', diff: 'easy',
+            title: 'Healthy Vegetable Pancake Recipe',
+            body: 'Ingredients: Gram Flour, Turmeric, Chopped onions, Tomatoes, Green chillies, Salt, Oil, Water.\n\nMethod:\n1. Mix four tablespoons of gram flour, some salt and half a teaspoon of turmeric in a bowl.\n2. Add 100 ml water and make a smooth batter.\n3. Take one small onion, one small tomato, a green chilli and chop them finely into small pieces.\n4. Add the chopped vegetables to the batter and mix.\n5. Heat a pan and grease it with oil.\n6. Pour some batter into the pan.\n7. Cook until the pancake is golden brown on both sides. Looks crispy, right?\n8. Serve it with a sauce made of coriander and tomatoes. Enjoy the healthy meal!',
+            mcqs: [
+              { q: '1. What should you add to make the batter smooth?', opts: ['a) Coriander', 'b) Water', 'c) Turmeric', 'd) Butter'], ans: 'b) Water' },
+              { q: '2. Which ingredient does NOT have an exact measurement mentioned in the recipe?', opts: ['a) Tomato', 'b) Chilli', 'c) Turmeric', 'd) Salt'], ans: 'd) Salt' },
+              { q: '3. When should we pour the batter into the pan?', opts: ['a) Before heating the pan', 'b) After greasing the hot pan', 'c) After washing the hot pan', 'd) Before mixing vegetables'], ans: 'b) After greasing the hot pan' },
+              { q: '4. What does the pancake being ‘golden brown’ mean?', opts: ['a) It has been cooked well on both sides', 'b) It has been burnt on both sides', 'c) The batter has been mixed well', 'd) There is enough turmeric in the batter'], ans: 'a) It has been cooked well on both sides' }
+            ],
+            ans: '1) b) Water\n2) d) Salt\n3) b) After greasing the hot pan\n4) a) It has been cooked well on both sides'
+          },
+          {
+            id: 'pst2', unit: 'Journey to the Top', area: 'Prose', obj: 'Application', diff: 'easy',
+            title: 'School Library Rules Poster',
+            body: 'WELCOME TO OUR SCHOOL LIBRARY\nTimings: 9:30 AM to 4:30 PM (Monday to Saturday)\n\nImportant Rules for Students:\n1. Maintain strict silence inside the reading hall.\n2. Each student can borrow two books at a time for 7 days.\n3. Do not tear, fold, or write inside library books.\n4. Return borrowed books on or before the due date to avoid a fine.\n5. Keep your bags outside on the rack before entering.',
+            mcqs: [
+              { q: '1. How many books can a student borrow at a time?', opts: ['a) One', 'b) Two', 'c) Four', 'd) Five'], ans: 'b) Two' },
+              { q: '2. On which day is the school library closed?', opts: ['a) Monday', 'b) Wednesday', 'c) Saturday', 'd) Sunday'], ans: 'd) Sunday' },
+              { q: '3. Where should students keep their bags before entering?', opts: ['a) On the reading table', 'b) Outside on the rack', 'c) Near the librarian', 'd) In the classroom'], ans: 'b) Outside on the rack' },
+              { q: '4. Why should books be returned on or before the due date?', opts: ['a) To get a prize', 'b) To avoid a fine', 'c) To buy new books', 'd) To borrow 5 books'], ans: 'b) To avoid a fine' }
+            ],
+            ans: '1) b) Two\n2) d) Sunday\n3) b) Outside on the rack\n4) b) To avoid a fine'
+          }
+        ]
+      };
+
+      /* =====================================================================
+         MARKS CONFIGURATIONS (30 / 40 / 50 Marks)
+         40M matches uploaded MQP & Blueprint exactly:
+         12×1M + 10×2M + 2×4M = 24 Questions, 40 Marks
+         ===================================================================== */
+      var CONFIGS = {
+        30: {
+          marks: 30,
+          totalQ: 19,
+          time: '60 Minutes',
+          counts: { s1: 3, s2: 3, s3: 4, s4: 2, s5pic: 1, s5sa: 5, poem: 1, poster: 0 }
+        },
+        40: {
+          marks: 40,
+          totalQ: 24,
+          time: '90 Minutes',
+          counts: { s1: 4, s2: 4, s3: 4, s4: 2, s5pic: 1, s5sa: 7, poem: 1, poster: 1 }
+        },
+        50: {
+          marks: 50,
+          totalQ: 29,
+          time: '120 Minutes (2 Hours)',
+          counts: { s1: 5, s2: 5, s3: 4, s4: 3, s5pic: 1, s5sa: 8, poem: 1, poster: 2 }
+        }
+      };
+
+      var state = {
+        marks: 40,
+        sets: [],
+        activeSetIdx: 0,
+        view: 'qp',
+        enableAK: true,
+        enableLogo: true
+      };
+
+      function shuffle(arr) {
+        var copy = arr.slice();
+        for (var i = copy.length - 1; i > 0; i--) {
+          var j = Math.floor(Math.random() * (i + 1));
+          var tmp = copy[i];
+          copy[i] = copy[j];
+          copy[j] = tmp;
+        }
+        return copy;
+      }
+
+      function pickPool(pool, count, diff) {
+        var filtered = diff === 'mixed' ? pool : pool.filter(function (x) { return x.diff === diff; });
+        var base = filtered.length >= count ? filtered : pool;
+        var sh = shuffle(base);
+        var out = [];
+        for (var i = 0; i < count; i++) {
+          out.push(JSON.parse(JSON.stringify(sh[i % sh.length])));
+        }
+        return out;
+      }
+
+      function buildSinglePaper(setNo) {
+        var cfg = CONFIGS[state.marks];
+        var diff = document.getElementById('sg7engsa2-diff').value;
+        return {
+          setNo: setNo,
+          marks: cfg.marks,
+          totalQ: cfg.totalQ,
+          s1: pickPool(BANK.sec1_mcq, cfg.counts.s1, diff),
+          s2: pickPool(BANK.sec2_fib, cfg.counts.s2, diff),
+          s3: pickPool(BANK.sec3_vsa, cfg.counts.s3, diff),
+          s4: pickPool(BANK.sec4_extracts, cfg.counts.s4, diff),
+          s5: pickPool(BANK.sec5_picture, cfg.counts.s5pic, diff).concat(pickPool(BANK.sec5_sa, cfg.counts.s5sa, diff)),
+          poem: pickPool(BANK.sec6_poem, cfg.counts.poem, diff),
+          poster: pickPool(BANK.sec6_poster, cfg.counts.poster, diff)
+        };
+      }
+
+      function generateSets() {
+        var numSets = parseInt(document.getElementById('sg7engsa2-sets').value, 10) || 1;
+        state.sets = [];
+        for (var s = 1; s <= numSets; s++) {
+          state.sets.push(buildSinglePaper(s));
+        }
+        state.activeSetIdx = 0;
+        renderSetSwitcher();
+        render();
+      }
+
+      function addAnotherSet() {
+        state.sets.push(buildSinglePaper(state.sets.length + 1));
+        state.activeSetIdx = state.sets.length - 1;
+        renderSetSwitcher();
+        render();
+      }
+
+      function renderSetSwitcher() {
+        var bar = document.getElementById('sg7engsa2-set-switcher');
+        if (state.sets.length <= 1) {
+          bar.style.display = 'none';
+          bar.innerHTML = '';
+          return;
+        }
+        bar.style.display = 'flex';
+        bar.innerHTML = state.sets.map(function (st, idx) {
+          return '<button type="button" class="sg7engsa2-set-pill' +
+            (idx === state.activeSetIdx ? ' sg7engsa2-active' : '') +
+            '" data-set-idx="' + idx + '">Set - ' + st.setNo + '</button>';
+        }).join('');
+        bar.querySelectorAll('.sg7engsa2-set-pill').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.activeSetIdx = parseInt(btn.getAttribute('data-set-idx'), 10);
+            renderSetSwitcher();
+            render();
+          });
+        });
+      }
+
+      function esc(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function allowUnderline(str) {
+        return esc(str).replace(/&lt;u&gt;/g, '<u>').replace(/&lt;\/u&gt;/g, '</u>');
+      }
+
+      function getMeta() {
+        return {
+          school: document.getElementById('sg7engsa2-school').value.trim() || 'Government Higher Primary School',
+          exam: document.getElementById('sg7engsa2-exam').value.trim() || 'SUMMATIVE ASSESSMENT - 2 (SA-2)',
+          year: document.getElementById('sg7engsa2-year').value.trim() || '2026-27',
+          date: document.getElementById('sg7engsa2-date').value.trim() || '___ / ___ / 2027',
+          time: document.getElementById('sg7engsa2-time').value.trim() || CONFIGS[state.marks].time,
+          student: document.getElementById('sg7engsa2-student').value.trim(),
+          regno: document.getElementById('sg7engsa2-regno').value.trim()
+        };
+      }
+
+      function makeLines(count) {
+        var html = '<div class="sg7engsa2-lines">';
+        for (var i = 0; i < count; i++) {
+          html += '<div class="sg7engsa2-line"></div>';
+        }
+        html += '</div>';
+        return html;
+      }
+
+      function buildHeaderHTML(subLabel, paper) {
+        var m = getMeta();
+        var setTag = state.sets.length > 1 ? ' [Set - ' + paper.setNo + ']' : '';
+        var html = '<div class="sg7engsa2-paper-top">';
+        html += '<div class="sg7engsa2-logo-row">';
+        if (state.enableLogo) html += SCHOOL_LOGO_SVG;
+        html += '<div>';
+        html += '<div class="sg7engsa2-board-title">' + esc(m.exam) + ' — ' + esc(m.year) + setTag + '</div>';
+        html += '<div class="sg7engsa2-school-name">' + esc(m.school) + (subLabel ? ' (' + esc(subLabel) + ')' : '') + '</div>';
+        html += '</div></div>';
+
+        html +=
+          '<div class="sg7engsa2-meta-grid">' +
+          '<div>Class: 7th Standard</div>' +
+          '<div>Subject: Second Language English</div>' +
+          '<div>Max. Marks: ' + paper.marks + '</div>' +
+          '<div>Time: ' + esc(m.time) + '</div>' +
+          '<div>Total Questions: ' + paper.totalQ + '</div>' +
+          '<div>Date: ' + esc(m.date) + '</div>' +
+          '</div>';
+
+        if (state.view === 'qp' || state.view === 'qca') {
+          html +=
+            '<div class="sg7engsa2-student-strip">' +
+            '<div>Student Name: ' + (m.student ? esc(m.student) : '____________________________') + '</div>' +
+            '<div>Register No.: ' + (m.regno ? esc(m.regno) : '______________') + '</div>' +
+            '<div>Date: ' + esc(m.date) + '</div>' +
+            '</div>';
+        }
+        html += '</div>';
+        return html;
+      }
+
+      function renderQuestionPaper(paper, withLines) {
+        var qNum = 1;
+        var html = buildHeaderHTML(withLines ? 'Question-Cum-Answer Sheet' : '', paper);
+
+        html +=
+          '<div class="sg7engsa2-instructions">' +
+          '<strong>General Instructions:</strong> 1. This question paper consists of ' + paper.totalQ + ' questions. 2. All questions are compulsory. 3. Write neatly and legibly.' +
+          '</div>';
+
+        // Section I: MCQ (1M)
+        html += '<div class="sg7engsa2-sec-head"><span>I. Four alternatives are given for each of the following statements. Choose the correct alternative.</span><span class="sg7engsa2-sec-marks">(' + paper.s1.length + ' × 1 = ' + paper.s1.length + ')</span></div>';
+        paper.s1.forEach(function (item) {
+          html += '<div class="sg7engsa2-q-item">';
+          html += '<div class="sg7engsa2-q-text">' + qNum + '. ' + allowUnderline(item.q) + '</div>';
+          html += '<div class="sg7engsa2-opts">' + item.opts.map(function (o) { return '<div>' + esc(o) + '</div>'; }).join('') + '</div>';
+          if (withLines) html += '<div class="sg7engsa2-inline-ans"><span>Ans:</span><div class="sg7engsa2-inline-rule"></div></div>';
+          html += '</div>';
+          qNum++;
+        });
+
+        // Section II: Fill in the blanks (1M)
+        html += '<div class="sg7engsa2-sec-head"><span>II. Fill in the blanks with suitable answers:</span><span class="sg7engsa2-sec-marks">(' + paper.s2.length + ' × 1 = ' + paper.s2.length + ')</span></div>';
+        paper.s2.forEach(function (item) {
+          html += '<div class="sg7engsa2-q-item">';
+          html += '<div class="sg7engsa2-q-text">' + qNum + '. ' + allowUnderline(item.q) + '</div>';
+          if (withLines) html += '<div class="sg7engsa2-inline-ans"><span>Ans:</span><div class="sg7engsa2-inline-rule"></div></div>';
+          html += '</div>';
+          qNum++;
+        });
+
+        // Section III: One or two sentences (1M)
+        html += '<div class="sg7engsa2-sec-head"><span>III. Answer the following questions in one or two sentences each:</span><span class="sg7engsa2-sec-marks">(' + paper.s3.length + ' × 1 = ' + paper.s3.length + ')</span></div>';
+        paper.s3.forEach(function (item) {
+          html += '<div class="sg7engsa2-q-item">';
+          html += '<div class="sg7engsa2-q-text">' + qNum + '. ' + esc(item.q) + '</div>';
+          if (withLines) html += makeLines(2);
+          html += '</div>';
+          qNum++;
+        });
+
+        // Section IV: Extracts (2M)
+        html += '<div class="sg7engsa2-sec-head"><span>IV. Read the following extracts and answer the questions that follow:</span><span class="sg7engsa2-sec-marks">(' + paper.s4.length + ' × 2 = ' + (paper.s4.length * 2) + ')</span></div>';
+        paper.s4.forEach(function (item) {
+          html += '<div class="sg7engsa2-q-item">';
+          html += '<div class="sg7engsa2-q-text">' + qNum + '. ' + esc(item.q) + '</div>';
+          item.subq.forEach(function (sq) {
+            html += '<div class="sg7engsa2-subq">' + esc(sq) + '</div>';
+            if (withLines) html += makeLines(2);
+          });
+          html += '</div>';
+          qNum++;
+        });
+
+        // Section V: Two or three sentences (2M, includes picture description)
+        html += '<div class="sg7engsa2-sec-head"><span>V. Answer the following questions in two or three sentences each:</span><span class="sg7engsa2-sec-marks">(' + paper.s5.length + ' × 2 = ' + (paper.s5.length * 2) + ')</span></div>';
+        paper.s5.forEach(function (item) {
+          html += '<div class="sg7engsa2-q-item">';
+          html += '<div class="sg7engsa2-q-text">' + qNum + '. ' + esc(item.q) + '</div>';
+          if (item.isPicture && item.svg) {
+            html += '<div class="sg7engsa2-svg-box">' + item.svg + '</div>';
+          }
+          if (withLines) html += makeLines(4);
+          html += '</div>';
+          qNum++;
+        });
+
+        // Section VI: Poem Completion (4M) & Poster Comprehension (4M)
+        var sec6Marks = (paper.poem.length + paper.poster.length) * 4;
+        html += '<div class="sg7engsa2-sec-head"><span>VI. Poem Completion &amp; Poster Comprehension:</span><span class="sg7engsa2-sec-marks">(' + (paper.poem.length + paper.poster.length) + ' × 4 = ' + sec6Marks + ')</span></div>';
+
+        paper.poem.forEach(function (item) {
+          html += '<div class="sg7engsa2-q-item">';
+          html += '<div class="sg7engsa2-q-text">' + qNum + '. Complete the following lines of the poem and write two pairs of rhyming words: (2 + 2 = 4)</div>';
+          html += '<div class="sg7engsa2-subq" style="white-space:pre-line;">' + esc(item.opt1) + '</div>';
+          html += '<div class="sg7engsa2-or-tag">(OR)</div>';
+          html += '<div class="sg7engsa2-subq" style="white-space:pre-line;">' + esc(item.opt2) + '</div>';
+          if (withLines) html += makeLines(7);
+          html += '</div>';
+          qNum++;
+        });
+
+        paper.poster.forEach(function (item) {
+          html += '<div class="sg7engsa2-q-item">';
+          html += '<div class="sg7engsa2-q-text">' + qNum + '. Read the given poster carefully and answer the questions that follow: (4 × 1 = 4)</div>';
+          html += '<div class="sg7engsa2-poster-card"><div class="sg7engsa2-poster-title">' + esc(item.title) + '</div><div class="sg7engsa2-poster-body">' + esc(item.body) + '</div></div>';
+          item.mcqs.forEach(function (mq) {
+            html += '<div class="sg7engsa2-subq">' + esc(mq.q) + '</div>';
+            html += '<div class="sg7engsa2-opts">' + mq.opts.map(function (o) { return '<div>' + esc(o) + '</div>'; }).join('') + '</div>';
+            if (withLines) html += '<div class="sg7engsa2-inline-ans"><span>Ans:</span><div class="sg7engsa2-inline-rule"></div></div>';
+          });
+          html += '</div>';
+          qNum++;
+        });
+
+        html += '<div class="sg7engsa2-watermark-preview">SmartGuruji</div>';
+        return html;
+      }
+
+      function renderAnswerKey(paper) {
+        var qNum = 1;
+        var html = buildHeaderHTML('Answer Key', paper);
+
+        function addBlock(title, marksStr, items) {
+          if (!items.length) return;
+          html += '<div class="sg7engsa2-sec-head"><span>' + title + '</span><span class="sg7engsa2-sec-marks">(' + marksStr + ')</span></div>';
+          items.forEach(function (it) {
+            var qLabel = it.q || it.title || 'Complete the poem and write two pairs of rhyming words.';
+            html +=
+              '<div class="sg7engsa2-ak-card">' +
+              '<div class="sg7engsa2-ak-q">Q' + qNum + '. ' + allowUnderline(qLabel) + '</div>' +
+              '<div class="sg7engsa2-ak-a">Answer: ' + esc(it.ans) + '</div>' +
+              '</div>';
+            qNum++;
+          });
+        }
+
+        addBlock('I. Multiple Choice Questions', paper.s1.length + ' × 1 = ' + paper.s1.length, paper.s1);
+        addBlock('II. Fill in the Blanks', paper.s2.length + ' × 1 = ' + paper.s2.length, paper.s2);
+        addBlock('III. Short Answers (1 Mark)', paper.s3.length + ' × 1 = ' + paper.s3.length, paper.s3);
+        addBlock('IV. Extracts (2 Marks)', paper.s4.length + ' × 2 = ' + (paper.s4.length * 2), paper.s4);
+        addBlock('V. Short Answers & Picture Description (2 Marks)', paper.s5.length + ' × 2 = ' + (paper.s5.length * 2), paper.s5);
+        addBlock('VI. Poem Completion & Poster Comprehension (4 Marks)', (paper.poem.length + paper.poster.length) + ' × 4 = ' + ((paper.poem.length + paper.poster.length) * 4), paper.poem.concat(paper.poster));
+
+        html += '<div class="sg7engsa2-watermark-preview">SmartGuruji</div>';
+        return html;
+      }
+
+      function renderBlueprint(paper) {
+        var html = buildHeaderHTML('Blueprint & Chapterwise Weightage', paper);
+        var q1Total = paper.s1.length + paper.s2.length + paper.s3.length;
+        var q2Total = paper.s4.length + paper.s5.length;
+        var q4Total = paper.poem.length + paper.poster.length;
+
+        // 1. Section-wise & Marks-wise Table
+        html += '<div class="sg7engsa2-bp-heading">1. Section-wise &amp; Marks-wise Distribution (Current Paper: ' + paper.marks + ' Marks)</div>';
+        html += '<div class="sg7engsa2-table-wrap"><table class="sg7engsa2-table"><thead><tr>' +
+          '<th>Section</th><th>Question Type</th><th>Questions</th><th>Marks Each</th><th>Total Marks</th>' +
+          '</tr></thead><tbody>' +
+          '<tr><td>I</td><td>Multiple Choice Questions (MCQ)</td><td>' + paper.s1.length + '</td><td>1</td><td>' + paper.s1.length + '</td></tr>' +
+          '<tr><td>II</td><td>Fill in the Blanks / Grammar</td><td>' + paper.s2.length + '</td><td>1</td><td>' + paper.s2.length + '</td></tr>' +
+          '<tr><td>III</td><td>Answer in One or Two Sentences</td><td>' + paper.s3.length + '</td><td>1</td><td>' + paper.s3.length + '</td></tr>' +
+          '<tr><td>IV</td><td>Read Extracts and Answer</td><td>' + paper.s4.length + '</td><td>2</td><td>' + (paper.s4.length * 2) + '</td></tr>' +
+          '<tr><td>V</td><td>Answer in 2–3 Sentences &amp; Picture Description</td><td>' + paper.s5.length + '</td><td>2</td><td>' + (paper.s5.length * 2) + '</td></tr>' +
+          '<tr><td>VI</td><td>Poem Completion (Internal Choice) &amp; Poster Comprehension</td><td>' + q4Total + '</td><td>4</td><td>' + (q4Total * 4) + '</td></tr>' +
+          '<tr class="sg7engsa2-total"><td colspan="2">GRAND TOTAL</td><td>' + paper.totalQ + '</td><td>-</td><td>' + paper.marks + '</td></tr>' +
+          '</tbody></table></div>';
+
+        // 2. Content Area-wise Summary
+        html += '<div class="sg7engsa2-bp-heading">2. Content Area-wise Weightage (Official 40-Mark SA-2 Blueprint)</div>';
+        html += '<div class="sg7engsa2-table-wrap"><table class="sg7engsa2-table"><thead><tr>' +
+          '<th>Content Area</th><th>1 Mark Qns</th><th>2 Mark Qns</th><th>4 Mark Qns</th><th>Total Qns</th><th>Total Marks</th>' +
+          '</tr></thead><tbody>' +
+          '<tr><td>Prose</td><td>8</td><td>5</td><td>1</td><td>15</td><td>23</td></tr>' +
+          '<tr><td>Poetry</td><td>3</td><td>4</td><td>1</td><td>8</td><td>15</td></tr>' +
+          '<tr><td>Supplementary Chapters</td><td>0</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>' +
+          '<tr class="sg7engsa2-total"><td>GRAND TOTAL</td><td>12</td><td>10</td><td>2</td><td>24</td><td>40</td></tr>' +
+          '</tbody></table></div>';
+
+        // 3. Official Chapterwise Weightage Chart (Transcribed from uploaded image)
+        html += '<div class="sg7engsa2-bp-heading">3. Official Chapterwise Weightage — Class 7 Second Language English (40 Marks)</div>';
+        html += '<div class="sg7engsa2-table-wrap"><table class="sg7engsa2-table"><thead><tr>' +
+          '<th>Sl. No.</th><th>Unit Name</th><th>1 Mark Qns</th><th>2 Mark Qns</th><th>4 Mark Qns</th><th>Total Qns</th><th>Total Marks</th>' +
+          '</tr></thead><tbody>' +
+          '<tr><td>1</td><td>The Wonder Bowl (Prose)</td><td>5</td><td>1</td><td>-</td><td>6</td><td>7</td></tr>' +
+          '<tr><td>2</td><td>Journey to the Top (Prose)</td><td>-</td><td>1</td><td>1</td><td>2</td><td>6</td></tr>' +
+          '<tr><td>3</td><td>Nest with Grandparents (Prose)</td><td>3</td><td>1</td><td>-</td><td>4</td><td>5</td></tr>' +
+          '<tr><td>4</td><td>Wealth and Values (Prose)</td><td>1</td><td>2</td><td>-</td><td>3</td><td>5</td></tr>' +
+          '<tr><td>5</td><td>Abou Ben Adhem (Poetry)</td><td>1</td><td>1</td><td>-</td><td>2</td><td>3</td></tr>' +
+          '<tr><td>6</td><td>Mountain Climbing (Poetry)</td><td>-</td><td>2</td><td>-</td><td>2</td><td>4</td></tr>' +
+          '<tr><td>7</td><td>The Quarrel (Poetry)</td><td>1</td><td>-</td><td>-</td><td>1</td><td>1</td></tr>' +
+          '<tr><td>8</td><td>Dear Grandma and Grandpa (Poetry)</td><td>1</td><td>1</td><td>1</td><td>3</td><td>7</td></tr>' +
+          '<tr><td>9</td><td>Pandora’s Box (Supplementary)</td><td>-</td><td>1</td><td>-</td><td>1</td><td>2</td></tr>' +
+          '<tr class="sg7engsa2-total"><td colspan="2">GRAND TOTAL</td><td>12</td><td>10</td><td>2</td><td>24</td><td>40</td></tr>' +
+          '</tbody></table></div>';
+
+        html += '<div class="sg7engsa2-watermark-preview">SmartGuruji</div>';
+        return html;
+      }
+
+      function render() {
+        var paper = state.sets[state.activeSetIdx];
+        if (!paper) return;
+
+        var q1Count = paper.s1.length + paper.s2.length + paper.s3.length;
+        var q2Count = paper.s4.length + paper.s5.length;
+        var q4Count = paper.poem.length + paper.poster.length;
+
+        document.getElementById('sg7engsa2-status').innerHTML =
+          '<span>Validated: ' + paper.totalQ + ' Questions • ' + paper.marks + ' Marks</span>' +
+          '<span>1M: ' + q1Count + ' Qs | 2M: ' + q2Count + ' Qs | 4M: ' + q4Count + ' Qs</span>';
+
+        var akTab = document.getElementById('sg7engsa2-tab-ak');
+        akTab.style.display = state.enableAK ? '' : 'none';
+        if (!state.enableAK && state.view === 'ak') {
+          state.view = 'qp';
+          syncTabUI();
+        }
+
+        var out = document.getElementById('sg7engsa2-output');
+        if (state.view === 'qp') out.innerHTML = renderQuestionPaper(paper, false);
+        else if (state.view === 'qca') out.innerHTML = renderQuestionPaper(paper, true);
+        else if (state.view === 'ak') out.innerHTML = renderAnswerKey(paper);
+        else out.innerHTML = renderBlueprint(paper);
+      }
+
+      function syncTabUI() {
+        document.querySelectorAll('#sg7engsa2-root .sg7engsa2-tab').forEach(function (t) {
+          t.classList.toggle('sg7engsa2-active', t.getAttribute('data-view') === state.view);
+        });
+      }
+
+      /* =====================================================================
+         TEACHER QUESTION EDITOR
+         ===================================================================== */
+      function openEditor() {
+        var paper = state.sets[state.activeSetIdx];
+        var box = document.getElementById('sg7engsa2-editor');
+        var list = document.getElementById('sg7engsa2-editor-list');
+        var html = '';
+        var qNum = 1;
+
+        function addGroup(key, arr) {
+          arr.forEach(function (item, idx) {
+            if (item.q !== undefined) {
+              html +=
+                '<div class="sg7engsa2-editor-row">' +
+                '<label>Q' + qNum + ' (' + esc(item.unit || '') + ')</label>' +
+                '<textarea data-key="' + key + '" data-idx="' + idx + '">' + esc(item.q) + '</textarea>' +
+                '</div>';
+            }
+            qNum++;
+          });
+        }
+
+        addGroup('s1', paper.s1);
+        addGroup('s2', paper.s2);
+        addGroup('s3', paper.s3);
+        addGroup('s4', paper.s4);
+        addGroup('s5', paper.s5);
+
+        list.innerHTML = html;
+        box.classList.add('sg7engsa2-open');
+        box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      function saveEditor() {
+        var paper = state.sets[state.activeSetIdx];
+        document.querySelectorAll('#sg7engsa2-editor-list textarea').forEach(function (ta) {
+          var key = ta.getAttribute('data-key');
+          var idx = parseInt(ta.getAttribute('data-idx'), 10);
+          paper[key][idx].q = ta.value.trim();
+        });
+        document.getElementById('sg7engsa2-editor').classList.remove('sg7engsa2-open');
+        render();
+      }
+
+      /* =====================================================================
+         UNIVERSAL CLEAN A4 PRINT / PDF ENGINE
+         Solves Samsung Internet & Embedded Website Save-as-PDF Issue
+         No page border, minimum 5mm margins, SmartGuruji corner watermark
+         ===================================================================== */
+      function buildStandalonePrintHTML() {
+        var content = document.getElementById('sg7engsa2-output').innerHTML;
+        return '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/>' +
+          '<meta name="viewport" content="width=device-width, initial-scale=1.0"/>' +
+          '<title>Class 7 Second Language English SA-2 - SmartGuruji</title>' +
+          '<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet"/>' +
+          '<style>' +
+          '@page { size: A4 portrait; margin: 5mm; }' +
+          '* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }' +
+          'html, body { margin: 0; padding: 0; background: #ffffff; color: #000000; font-family: "Noto Sans", sans-serif; font-size: 9.8pt; line-height: 1.32; }' +
+          '.sg_print_sheet { border: none; padding: 0 0 6mm 0; }' +
+          '.sg7engsa2-paper-top { text-align: center; border-bottom: 1.4pt solid #000000; padding-bottom: 5px; margin-bottom: 7px; }' +
+          '.sg7engsa2-logo-row { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 3px; }' +
+          '.sg7engsa2-logo-svg { width: 34px; height: 34px; }' +
+          '.sg7engsa2-board-title { font-size: 11.8pt; font-weight: 800; margin: 0; }' +
+          '.sg7engsa2-school-name { font-size: 10.5pt; font-weight: 700; margin: 2px 0 4px 0; }' +
+          '.sg7engsa2-meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px 8px; text-align: left; font-size: 9.2pt; font-weight: 600; border-top: 0.6pt dashed #333333; padding-top: 4px; }' +
+          '.sg7engsa2-student-strip { display: grid; grid-template-columns: 2fr 1.2fr 1fr; gap: 6px; margin-top: 5px; padding: 4px 7px; border: 0.7pt solid #000000; font-size: 9.2pt; font-weight: 600; text-align: left; }' +
+          '.sg7engsa2-instructions { font-size: 8.8pt; padding: 4px 6px; margin-bottom: 6px; background: #f8fafc; }' +
+          '.sg7engsa2-sec-head { display: flex; justify-content: space-between; align-items: baseline; background: #f3f4f6; padding: 3px 7px; border-left: 2.6pt solid #000000; margin: 7px 0 5px 0; font-size: 9.8pt; font-weight: 800; break-after: avoid; page-break-after: avoid; }' +
+          '.sg7engsa2-sec-marks { white-space: nowrap; font-size: 9.2pt; }' +
+          '.sg7engsa2-q-item { margin-bottom: 5px; break-inside: avoid; page-break-inside: avoid; }' +
+          '.sg7engsa2-q-text { font-size: 9.8pt; font-weight: 600; margin: 0 0 2px 0; white-space: pre-line; }' +
+          '.sg7engsa2-opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 12px; padding-left: 14px; font-size: 9.4pt; }' +
+          '.sg7engsa2-subq { padding-left: 14px; margin-top: 2px; font-size: 9.4pt; font-weight: 600; }' +
+          '.sg7engsa2-svg-box { margin: 4px 0 4px 14px; max-width: 360px; border: 0.8pt solid #000000; padding: 3px; }' +
+          '.sg7engsa2-svg-box svg { width: 100%; height: auto; display: block; }' +
+          '.sg7engsa2-poster-card { margin: 4px 0 6px 14px; border: 1pt solid #000000; padding: 6px 10px; background: #f9fafb; font-size: 9.2pt; }' +
+          '.sg7engsa2-poster-title { text-align: center; font-weight: 800; border-bottom: 0.6pt dashed #333333; padding-bottom: 3px; margin-bottom: 4px; }' +
+          '.sg7engsa2-poster-body { white-space: pre-line; }' +
+          '.sg7engsa2-or-tag { font-weight: 800; text-align: center; margin: 3px 0; max-width: 180px; }' +
+          '.sg7engsa2-lines { margin: 2px 0 3px 14px; }' +
+          '.sg7engsa2-line { height: 8.5mm; border-bottom: 0.6pt dotted #222222; width: 100%; }' +
+          '.sg7engsa2-inline-ans { display: flex; align-items: flex-end; gap: 6px; margin: 2px 0 3px 14px; font-size: 9.3pt; font-weight: 600; }' +
+          '.sg7engsa2-inline-rule { flex: 1; border-bottom: 0.6pt dotted #222222; height: 5.8mm; }' +
+          '.sg7engsa2-ak-card { padding: 4px 7px; margin-bottom: 4px; border-left: 2.2pt solid #000000; background: #f9fafb; break-inside: avoid; page-break-inside: avoid; }' +
+          '.sg7engsa2-ak-q { font-weight: 700; margin-bottom: 2px; }' +
+          '.sg7engsa2-ak-a { font-weight: 600; white-space: pre-line; }' +
+          '.sg7engsa2-bp-heading { font-size: 10.2pt; font-weight: 800; margin: 8px 0 4px 0; break-after: avoid; }' +
+          '.sg7engsa2-table-wrap { margin-bottom: 8px; }' +
+          '.sg7engsa2-table { width: 100%; border-collapse: collapse; font-size: 8.8pt; }' +
+          '.sg7engsa2-table th, .sg7engsa2-table td { border: 0.6pt solid #000000; padding: 3px 5px; text-align: left; }' +
+          '.sg7engsa2-table th { background: #e5e7eb; color: #000000; font-weight: 700; }' +
+          '.sg7engsa2-table tr.sg7engsa2-total td { background: #f3f4f6; font-weight: 800; }' +
+          '.sg7engsa2-watermark-preview { display: none; }' +
+          '.sg7engsa2-fixed-wm { position: fixed; bottom: 1.5mm; right: 3mm; font-size: 8.5pt; font-weight: 700; color: #666666; letter-spacing: 0.4px; }' +
+          '</style></head><body>' +
+          '<div class="sg_print_sheet">' + content + '</div>' +
+          '<div class="sg7engsa2-fixed-wm">SmartGuruji</div>' +
+          '<script>window.onload = function(){ setTimeout(function(){ window.focus(); window.print(); }, 350); };<\/script>' +
+          '</body></html>';
+      }
+
+      function executePrint() {
+        var printHTML = buildStandalonePrintHTML();
+
+        // Strategy 1: Standalone clean tab (fixes Samsung Internet & embedded iframe Save-as-PDF)
+        var win = null;
+        try {
+          win = window.open('', '_blank');
+        } catch (e) {
+          win = null;
+        }
+        if (win && win.document) {
+          win.document.open();
+          win.document.write(printHTML);
+          win.document.close();
+          return;
+        }
+
+        // Strategy 2: Hidden isolated iframe fallback (when popups are blocked)
+        try {
+          var oldFrame = document.getElementById('sg7engsa2-print-frame');
+          if (oldFrame) oldFrame.parentNode.removeChild(oldFrame);
+
+          var iframe = document.createElement('iframe');
+          iframe.id = 'sg7engsa2-print-frame';
+          iframe.style.position = 'fixed';
+          iframe.style.right = '0';
+          iframe.style.bottom = '0';
+          iframe.style.width = '0';
+          iframe.style.height = '0';
+          iframe.style.border = '0';
+          document.body.appendChild(iframe);
+
+          var doc = iframe.contentWindow.document;
+          doc.open();
+          doc.write(printHTML);
+          doc.close();
+          setTimeout(function () {
+            iframe.contentWindow.focus();
+            iframe.contentWindow.print();
+          }, 400);
+        } catch (err) {
+          // Strategy 3: Direct browser print fallback
+          window.print();
+        }
+      }
+
+      /* =====================================================================
+         EVENT BINDINGS
+         ===================================================================== */
+      var markBtns = document.querySelectorAll('#sg7engsa2-root .sg7engsa2-mark-btn');
+      markBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          markBtns.forEach(function (b) { b.classList.remove('sg7engsa2-active'); });
+          btn.classList.add('sg7engsa2-active');
+          state.marks = parseInt(btn.getAttribute('data-marks'), 10);
+          document.getElementById('sg7engsa2-time').value = CONFIGS[state.marks].time;
+          generateSets();
+        });
+      });
+
+      document.querySelectorAll('#sg7engsa2-root .sg7engsa2-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          state.view = tab.getAttribute('data-view');
+          syncTabUI();
+          render();
+        });
+      });
+
+      document.getElementById('sg7engsa2-btn-new').addEventListener('click', generateSets);
+      document.getElementById('sg7engsa2-btn-set').addEventListener('click', addAnotherSet);
+      document.getElementById('sg7engsa2-btn-edit').addEventListener('click', openEditor);
+      document.getElementById('sg7engsa2-btn-save-edit').addEventListener('click', saveEditor);
+      document.getElementById('sg7engsa2-btn-close-edit').addEventListener('click', function () {
+        document.getElementById('sg7engsa2-editor').classList.remove('sg7engsa2-open');
+      });
+
+      document.getElementById('sg7engsa2-btn-ak').addEventListener('click', function () {
+        state.enableAK = true;
+        document.getElementById('sg7engsa2-toggle-ak').checked = true;
+        state.view = 'ak';
+        syncTabUI();
+        render();
+      });
+
+      document.getElementById('sg7engsa2-btn-print').addEventListener('click', executePrint);
+
+      document.getElementById('sg7engsa2-btn-reset').addEventListener('click', function () {
+        state.marks = 40;
+        markBtns.forEach(function (b) { b.classList.toggle('sg7engsa2-active', b.getAttribute('data-marks') === '40'); });
+        document.getElementById('sg7engsa2-school').value = 'Government Higher Primary School';
+        document.getElementById('sg7engsa2-exam').value = 'SUMMATIVE ASSESSMENT - 2 (SA-2)';
+        document.getElementById('sg7engsa2-year').value = '2026-27';
+        document.getElementById('sg7engsa2-date').value = '___ / ___ / 2027';
+        document.getElementById('sg7engsa2-time').value = '90 Minutes';
+        document.getElementById('sg7engsa2-student').value = '';
+        document.getElementById('sg7engsa2-regno').value = '';
+        document.getElementById('sg7engsa2-sets').value = '1';
+        document.getElementById('sg7engsa2-diff').value = 'mixed';
+        document.getElementById('sg7engsa2-toggle-ak').checked = true;
+        document.getElementById('sg7engsa2-toggle-logo').checked = true;
+        document.getElementById('sg7engsa2-editor').classList.remove('sg7engsa2-open');
+        state.enableAK = true;
+        state.enableLogo = true;
+        state.view = 'qp';
+        syncTabUI();
+        generateSets();
+      });
+
+      document.getElementById('sg7engsa2-toggle-ak').addEventListener('change', function (e) {
+        state.enableAK = e.target.checked;
+        render();
+      });
+
+      document.getElementById('sg7engsa2-toggle-logo').addEventListener('change', function (e) {
+        state.enableLogo = e.target.checked;
+        render();
+      });
+
+      ['sg7engsa2-school', 'sg7engsa2-exam', 'sg7engsa2-year', 'sg7engsa2-date', 'sg7engsa2-time', 'sg7engsa2-student', 'sg7engsa2-regno'].forEach(function (id) {
+        document.getElementById(id).addEventListener('input', render);
+      });
+
+      ['sg7engsa2-sets', 'sg7engsa2-diff'].forEach(function (id) {
+        document.getElementById(id).addEventListener('change', generateSets);
+      });
+
+      // Initial Generation (40 Marks Official SA-2 Pattern)
+      generateSets();
+    })();
+  </script>
 </body>
 </html>
